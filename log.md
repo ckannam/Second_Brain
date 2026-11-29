@@ -1713,3 +1713,21 @@ reason; confirm Danny's full name + firm for the CRM. Related: [[solace-health]]
 
 ## [2026-11-01] ingest | ATP Non-Dilutive Funding Plan (Nov 1, 2026) + Drive reconciliation
 Ingested the Nov 1 2026 ATP funding plan — a verified shortlist + corrections + Nov–Jun timeline, centered on **NC state + Duke non-dilutive money**, a lane the vault hadn't mapped (the existing [[atp-federal-funding-landscape]] is federal/DoD only). Created source page [[atp-nondilutive-funding-plan-2026-11]] and a new companion concept page [[atp-nc-nondilutive-funding]]. Enriched [[athletic-training-portal]], [[atp-federal-funding-landscape]], and [[xtech-search]] with reciprocal links. **Reconciled the plan against ATP's shared Google Drive** (per "we have access to the ATP Drive"): (1) ✅ **resolved the memo's "$240K vs $315K" Navy Phase I question** — `ATP_Navy_SBIR_Vol3_Cost_Volume.xlsx` shows **DON26BZ05-NV068 ceiling $315K**, ATP proposed **$314,168**; (2) ✅ corrected the federal page — **NV068 is the topic ATP actually submitted to** (received ~Sep 23 2026), not a watch-for-reposts topic; (3) ✅ the **Nov 4 xTech event is absent from ATP's own Drive tracker** too (only Oct 19 Search 10 + ~Dec Kinetic Reach), corroborating the memo's "unverified" flag; (4) noted Jaylen certifies **primary employment with ATP** in the Navy intake, so the SEED full-time test may be live for him. Still open (need Jaylen): SOS registration date, founder full-time hours, revenue/ownership. Filed action items to [[tasks]]. Bottom line: the plan **lines up** with what the vault + Drive know about ATP; the one hard conflict (Navy $ figure) is resolved in the plan's favor.
+
+## [2026-11-29] autoresearch | Weekly build (Sunday run)
+
+**Cadence gate:** Sunday ✅ (full loop runs).
+
+**Phase 0 baseline:** HEALTH_DEBT = 0, defect set empty. No Phase-1 fast-track heals.
+
+**Phase 2 build (branch `autoresearch/night-2026-11-29`):**
+
+1. **DSIP + AFWERX Nov 2026 monitoring check** (🔁 @cloud recurring task) — web-searched FY27 R2 status, AFWERX FOTs, SOCOM BAA, and ARM27BX01-DP001 (prior unresolved item). Key findings: FY27 R2 pre-released Nov 4 (83 topics, opens DSIP Dec 2, proposals due Jan 6 2027); **no 711 HPW / human-performance topic found** in secondary sources — same finding as FY27 R1; ARM27BX01-DP001 confirmed as Army spectrum/EW topic (not human performance, deadline passed → closed); SOCOM BAA HT9425-23-S-SOC1 confirmed via Simpler.Grants.gov as running to Jul 2028, human performance optimization named as research area. Updated [[atp-federal-funding-landscape]] with a dated 2026-11-29 monitoring note; progress note filed to task.
+
+2. **Skill audit — `concert-digest`** (@cloud Improve + general skills) — applied [[skill-authoring-playbook]] 6-section checklist. Structural fix: description changed from imperative "Use to compose…" to third-person "Composes (and, in standalone mode, sends)…" (same §1 pattern as the startup-radar fix). Created [[skill-audit-concert-digest]] audit page; updated [[skill-audits-2026]] running table (5 audited skills, universal §5 gap documented). Indexed. Progress note filed to task.
+
+**Phase 3 (build-heal):** HEALTH_DEBT = 0 after build — no build-introduced debt.
+
+**Phase 4 MODE B:** Created [[socom-baa-human-performance]] — a new concept page for the USSOCOM Extramural Biomedical and Human Performance R&D BAA (HT9425-23-S-SOC1). The monitoring work confirmed this as ATP's highest mission-fit standing federal vehicle, but no dedicated page existed. Page passes new-page test: specific funding vehicle, distinct from [[atp-federal-funding-landscape]] (the strategic overview); reusable as a link target. Indexed; reciprocal link added to [[atp-federal-funding-landscape]].
+
+**Phase 5:** One morning PR opened (branch → main) for review-lane work.

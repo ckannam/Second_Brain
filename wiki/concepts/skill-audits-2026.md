@@ -160,5 +160,56 @@ that infrastructure exists, the [[vault-autoresearch]] HEALTH_DEBT ratchet remai
 vault-level proxy for skill quality — a skill that sends the loop off-track shows up as raised
 debt. See [[evals-for-taste]] for the pattern, [[llm-as-judge]] for the grader architecture.
 
+---
+
+## 2026-11-29 — `concert-digest` (51 lines)
+
+**Subject:** `.claude/skills/concert-digest/SKILL.md`, 51 lines. Weekly concert digest
+composer: reads `profile/concert-taste.md`, web-searches artists + local venue calendars for
+the active metro, ranks by taste tier, delivers a text-native iMessage block. Two modes:
+standalone (compose + send) and section (compose only). Full audit in
+[[skill-audit-concert-digest]].
+
+**§1 Description (trigger surface): 🔧 (fixed)**
+Opened with imperative "Use to compose…" — same pattern the startup-radar audit (2026-10-11)
+corrected to third-person. Applied: "Use to compose (and, in standalone mode, send)" →
+"Composes (and, in standalone mode, sends)." All trigger keywords retained. Description is
+otherwise strong: specific action ("run the concert digest"), delivery channel (iMessage),
+launch context (Monday launchd), and what+when.
+
+**§2 Progressive disclosure: ✅**
+51 lines — well under the ceiling. No reference files needed.
+
+**§3 Concise: ✅**
+Steps are lean and imperative; Rules section is 3 short bullets. No padding.
+
+**§4 Degrees of freedom: ✅**
+Narrow bridge: exact sequence, verbatim osascript command, clean mode binary (standalone/section).
+
+**§5 Evals: 🟡 (recommend — not applied)**
+No evals. Three recommended triples: (1) show found → correct block format, (2) no shows →
+honest fallback message, not a fabricated show, (3) standalone mode → osascript appears,
+no duplicate print. See [[skill-audit-concert-digest]] §5 for the full triplets.
+
+**§6 Anti-patterns: ✅**
+No time-sensitive content, no voodoo constants, forward slashes, consistent terminology.
+
+**Verdict:** 5 clean, 1 structural fix applied (§1 description → third person), 1 eval recommendation.
+
+---
+
+## Updated summary table (2026-11-29)
+
+| Skill | Lines | §1 Desc | §2 Disclosure | §3 Concise | §4 Freedom | §5 Evals | §6 Anti-patterns | Fixed |
+|---|---|---|---|---|---|---|---|---|
+| `startup-radar` (2026-08-08) | 198 | ✅ | ✅ | ✅ | ✅ | 🟡 | 🔧 path | Step 7 path |
+| `orchestrate-agents` (2026-09-13) | 55 | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | none |
+| `wiki-query` (2026-09-13) | 71 | ✅ | ✅ | 🟡 | ✅ | 🟡 | ✅ | none |
+| `vault-autoresearch` (2026-09-13) | 41 | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | none |
+| `startup-radar` re-audit (2026-10-11) | 198 | 🔧→✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | description + step num |
+| `concert-digest` (2026-11-29) | 51 | 🔧→✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | description (third-person) |
+
+**Cross-skill pattern (unchanged):** universal gap is **evals (§5)** — no vault skill has an objective test harness. The recurring §1 fix ("Use to X" → third-person verb) has now appeared in `startup-radar` and `concert-digest`; worth a pass on the remaining unaudited skills (`token-context-management`, `claude-chat-prompt`, `claude-code-prompt`, `claude-cowork-prompt`).
+
 Related: [[skill-authoring-playbook]] · [[skill-audit-worked-example]] · [[skill-trigger-tuning]] ·
 [[evals-for-taste]] · [[vault-autoresearch]] · [[Claude Mastery]].

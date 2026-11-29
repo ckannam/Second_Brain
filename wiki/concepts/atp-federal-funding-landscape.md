@@ -50,6 +50,25 @@ Weekly scan run per the `@cloud` monitoring task. Key findings (web-verified, se
 
 ---
 
+### 🔁 DSIP + AFWERX monitoring note — 2026-11-29
+
+Monthly scan per the `@cloud` monitoring task. FY27 R1 closed Nov 25, 2026. FY27 R2 is now in its pre-release window (web-verified, secondary sources).
+
+**FY27 Release 2 status:** Pre-release opened November 4, 2026 (direct TPOC contact allowed through Dec 2). Topics open in DSIP December 2, 2026, 8:00 AM ET — **this week.** Proposal deadline January 6, 2027, 12:00 PM ET. 83 topics total (60 SBIR, 23 STTR) across 7 components; 33 are Direct-to-Phase-II. Source: BWCO Consulting topic index (secondary) — verify on dodsbirsttr.mil from Dec 2 when portal opens.
+
+**Human performance topics in FY27 R2: NONE found in secondary sources.** Known topics skew toward: quantum sensing, autonomous systems, advanced materials (DAF), missile defense (MDA), electromagnetic spectrum operations/AI hardware security (DTRA/Army). No 711th HPW / human-performance listing appeared. **Same finding as FY27 R1.** Directly verify on DSIP after Dec 2 (filtering "Air Force" + keyword "human") to confirm before the Jan 6 deadline.
+
+**AFWERX Focused Open Topics:** No human performance FOT confirmed open for Nov/Dec 2026. FY27 R1 FOT closed Nov 25. Program structure is shifting from traditional "open topics" toward mission-driven "Focused Open Topics" — topic mix may change. Next pre-release: first Wednesday of January 2027 for FY27 R3.
+
+**ARM27BX01-DP001 — resolved (from Oct-11 unresolved item):** Confirmed as an Army SBIR Direct-to-Phase-II topic tied to the "G-TEAD USAREUR-AF ACE 27-02: Spectrum Enabled Warfare" xTech competition — **electromagnetic spectrum operations, not human performance.** White papers were due October 23, 2026 on xtech.army.mil. This topic is not relevant to ATP; closing the unresolved flag.
+
+**SOCOM BAA — confirmed and updated:** HT9425-23-S-SOC1 ("Extramural Biomedical and Human Performance R&D") runs August 2023 – July 31, 2028, administered by USAMRAA / Defense Health Agency Contracting Activity. Research areas confirmed include: early intervention in life-threatening injuries, prolonged field care, **human performance optimization**, canine medicine/performance, brain health, immune response. This is a rolling, annually-updated BAA — ATP's most direct mission fit in a standing vehicle. The discovery@socom.mil address was not found in official BAA documents; use the Simpler.Grants.gov listing (d105798f-211e-41bd-9361-46a7f634ea96) or the official attachment as the submission channel until confirmed.
+
+**Action items for ATP this period:**
+- **Dec 2 → check DSIP directly** for the full FY27 R2 topic list (filtering human performance / Air Force); secondary sources may miss late-added 711 HPW topics.
+- **SOCOM BAA** remains open and directly on-mission; submit via official channels (Simpler.Grants.gov or Engage SOF / Vulcan) rather than the unconfirmed email.
+- **CHEERS window** (711th HPW, FA2384-24-S-2233) remains open through Sep 30, 2027.
+
 ---
 
 ## 0. The three moves that actually matter for ATP (prioritized)
@@ -257,4 +276,4 @@ file an Army SBIR/STTR Phase I (≤$300K) Mar 4–Apr 30, 2027.
 
 Related: [[athletic-training-portal]] · [[atp-competitive-analysis]] · [[atp-nc-nondilutive-funding]]
 · [[atp-nondilutive-funding-plan-2026-11]] · [[atp-dod-federal-landscape-2026]] · [[xtech-search]]
-· [[Barbara Knight]] · [[Frank Schwagel]] · [[dorm room fund]] · [[capital-strategy]] · [[Job Search]] · [[cole]]
+· [[socom-baa-human-performance]] · [[Barbara Knight]] · [[Frank Schwagel]] · [[dorm room fund]] · [[capital-strategy]] · [[Job Search]] · [[cole]]
