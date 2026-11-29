@@ -50,6 +50,53 @@ Weekly scan run per the `@cloud` monitoring task. Key findings (web-verified, se
 
 ---
 
+### 🔁 DSIP + AFWERX monitoring note — 2026-11-29
+
+Monthly `@cloud` scan (the Nov 4 first-Wednesday check was missed; this covers it). Web-verified
+against secondary indexers — **DSIP (dodsbirsttr.mil) remains inaccessible via the session proxy,
+so every topic below must be confirmed directly on DSIP before acting.**
+
+**FY27 Release 2 is LIVE — and the author-contact window is open NOW.** R2 pre-released
+**Nov 4, 2026**; topics **open Dec 2, 2026 (8:00 AM ET)** and **close Jan 6, 2027 (12:00 PM ET)**.
+Scale: **~83 topics** (≈60 SBIR + 23 STTR) across seven components, **33 of them Direct-to-Phase-II
+only**. Phase I ceilings $150K–$315K; D2P2 $1.75M–$3M. **Direct contact with topic authors is
+allowed only during pre-release (now through Dec 2)** — so if any R2 topic fits, the window to call
+the author closes when proposals open. *This is the actionable item from this scan.*
+
+**Human-performance topics in FY27 R2: none confirmed as a direct fit.** Nothing on
+musculoskeletal health, physical readiness, wearables, or training-load. Two adjacencies only:
+- **DTR27BZ02-NV004** (DTRA) — "Validation & Verification of Computational Modeling of Human Blast
+  Injury on the Battlefield," Phase I ≤ $250K. Human-body biomechanics / injury FEA, but **blast
+  injury**, not routine MSK readiness — weak fit.
+- **MDA27BZ02-DV009** (MDA) — "Simulated Operator Decision Models," human-machine teaming, not
+  physical performance.
+  *Consistent with every prior month: the monthly DSIP release cycle is still not where ATP's
+  direct topic lives.* Verify on DSIP that no un-indexed HP topic exists before Dec 2.
+
+**SOCOM standing BAA — identifier now pinned.** The vault's "SOCOM rolling BAA for biomedical +
+human performance" (noted 2026-10-11) is **BAA HT9425-23-S-SOC1**, "Extramural Biomedical and
+Human Performance Research and Development," open continuously **1 Aug 2023 – 31 Jul 2028**
+(updated annually). Named research areas explicitly include **human performance, force health
+protection / environmental medicine, and brain health**. Budgets **$2M–$10M over up to 5 years**,
+no cost share. **Pre-applications go through eBRAP on a rolling basis**; invited full proposals
+generally due ~60 days after invitation; funding decisions typically within ~180 days.
+⚠️ **Correction to the 2026-10-11 note:** the "discovery@socom.mil" contact could not be verified
+in any source this scan — the authoritative submission path is **eBRAP (ebrap.org)**, not that
+email. This remains ATP's **most direct federal fit** and is independent of the DSIP cycle.
+(Separate, narrower: **USSOCOM Medical Extraction BAA (MED FCD)**, rolling Aug 25 – Dec 31, 2026
+via the Vulcan platform — medical-extraction scope, weaker fit.)
+
+**AFWERX Focused Open Topics:** no standalone human-performance FOT found for Nov 2026. AFWERX/
+SpaceWERX topics now ride inside the unified monthly DoW SBIR/STTR releases (first-Wednesday
+cadence), so they are already covered by the R2 sweep above; no separate HP FOT is open.
+
+*Sources (secondary — verify on primary before acting):* navysbir.com (R2 topic schedule),
+sciencedocs.com + team-80.com (R2 dates/scale), bwcoconsulting.com & investech-consulting.com
+(R2 topic index), simpler.grants.gov / ebrap.org (SOCOM BAA HT9425-23-S-SOC1), afwerx.com +
+DVIDS (AFWERX cadence / 711 HPW background).
+
+---
+
 ---
 
 ## 0. The three moves that actually matter for ATP (prioritized)
