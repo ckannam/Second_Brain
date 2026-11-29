@@ -73,8 +73,9 @@ musculoskeletal health, physical readiness, wearables, or training-load. Two adj
   *Consistent with every prior month: the monthly DSIP release cycle is still not where ATP's
   direct topic lives.* Verify on DSIP that no un-indexed HP topic exists before Dec 2.
 
-**SOCOM standing BAA — identifier now pinned.** The vault's "SOCOM rolling BAA for biomedical +
-human performance" (noted 2026-10-11) is **BAA HT9425-23-S-SOC1**, "Extramural Biomedical and
+**SOCOM standing BAA — identifier now pinned → own page [[ussocom-biomedical-human-performance-baa]].**
+The vault's "SOCOM rolling BAA for biomedical + human performance" (noted 2026-10-11) is
+**BAA HT9425-23-S-SOC1**, "Extramural Biomedical and
 Human Performance Research and Development," open continuously **1 Aug 2023 – 31 Jul 2028**
 (updated annually). Named research areas explicitly include **human performance, force health
 protection / environmental medicine, and brain health**. Budgets **$2M–$10M over up to 5 years**,

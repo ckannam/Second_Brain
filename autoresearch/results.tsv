@@ -64,3 +64,6 @@ ts	mode	target	debt_before	debt_after	status	note
 2026-09-13T06:13	A	(build check)	0	0	skip	HEALTH_DEBT 0 after Phase-1 build (tasks/+autoresearch/ only; scorer scans wiki/+crm/); no build-introduced defect
 2026-09-13T06:13	B	tasks/index.md (Sourcing & verification)	0	0	keep	MODE B-src first live run: 1 source-to-ingest proposal (Code with Claude 2026 -> refresh claude-code-memory/subagents/agent-teams); @human verify vs primary sources
 2026-11-08T01:12	A	(none)	0	0	skip	Phase-0 baseline HEALTH_DEBT=0, empty defect set; no Phase-1 fast-track heals needed tonight
+2026-11-29T01:30	A	(none)	0	0	skip	Phase-0 baseline HEALTH_DEBT=0, empty defect set; no Phase-1 fast-track heals
+2026-11-29T01:45	A	(build check)	0	0	skip	re-scored after Phase 2 build + Phase 3 write-back; no build-introduced objective debt
+2026-11-29T01:55	B	wiki/entities/ussocom-biomedical-human-performance-baa.md	0	0	keep	MODE B: new entity page for USSOCOM standing BAA HT9425-23-S-SOC1 (ATP most-direct federal fit); consolidates from atp-federal-funding-landscape; indexed + reciprocal link; HEALTH_DEBT stays 0
