@@ -144,21 +144,54 @@ fixes applied or needed.
 
 ---
 
-## Summary across all audited skills (2026-09-13)
+## 2026-11-29 — `concert-digest` (51 lines)
+
+**Subject:** `.claude/skills/concert-digest/SKILL.md`, 51 lines, git-tracked. Composes Cole's
+weekly "Concerts near you" iMessage digest from `profile/concert-taste.md` + web search; ranks by
+taste tier and proximity; caps ~8–12 shows; standalone mode *sends* via `osascript`, section mode
+returns the block only. Full write-up: [[skill-audit-concert-digest]].
+
+**§1 Description: 🔧 fixed** — lead verb was second-person imperative ("Use to compose…");
+reformed to third-person ("Composes…") per playbook §1, every trigger term preserved
+(no-behavior-change, same class as the `startup-radar` fix).
+**§2 Disclosure: ✅** 51 lines, no split needed.
+**§3 Concise: ✅** imperative steps, template output, absolute Mac send-path correct for a
+local/standalone skill.
+**§4 Freedom: ✅** low-to-medium; exact output template + delivery commands (narrow bridge),
+prose latitude for search/ranking; strong anti-hallucination guard on ticket links.
+**§5 Evals: 🟡** none — recommend 3 triples (love-tier match, quiet-week fallback, `MODE=section`
+no-send); flagged higher priority than average because the skill performs an **outward send**.
+**§6 Anti-patterns: ✅** no time-baking (`TODAY` passed in), one delivery path per mode, no nested
+refs/Windows paths, consistent terms, `~8–12` cap justified.
+
+**Verdict:** 5 clean, 1 structural fix (§1 description), 1 eval rec. Healthy skill.
+
+---
+
+## Summary across all audited skills
 
 | Skill | Lines | §1 Desc | §2 Disclosure | §3 Concise | §4 Freedom | §5 Evals | §6 Anti-patterns | Fixed |
 |---|---|---|---|---|---|---|---|---|
 | `startup-radar` (2026-08-08) | 198 | ✅ | ✅ | ✅ | ✅ | 🟡 | 🔧 path | Step 7 path |
-| `orchestrate-agents` | 55 | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | none |
-| `wiki-query` | 71 | ✅ | ✅ | 🟡 | ✅ | 🟡 | ✅ | none |
-| `vault-autoresearch` | 41 | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | none |
+| `orchestrate-agents` (2026-09-13) | 55 | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | none |
+| `wiki-query` (2026-09-13) | 71 | ✅ | ✅ | 🟡 | ✅ | 🟡 | ✅ | none |
+| `vault-autoresearch` (2026-09-13) | 41 | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | none |
+| `startup-radar` re-audit (2026-10-11) | 198 | 🔧→✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | description + step num |
+| `concert-digest` (2026-11-29) | 51 | 🔧→✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | §1 3rd-person |
+
+(`skill-audit-wiki-query` and `skill-audit-vault-autoresearch` also carry standalone deep-dive
+pages; `startup-radar`'s is [[skill-audit-startup-radar]], `concert-digest`'s is
+[[skill-audit-concert-digest]].)
 
 **Cross-skill pattern:** the universal gap is **evals (§5)**. Every audited skill lacks an
-objective test harness. The one-line fix for all four: write ~3 `(query, files,
-expected_behavior)` triples each and run them once before any description or body change. Until
-that infrastructure exists, the [[vault-autoresearch]] HEALTH_DEBT ratchet remains the
-vault-level proxy for skill quality — a skill that sends the loop off-track shows up as raised
-debt. See [[evals-for-taste]] for the pattern, [[llm-as-judge]] for the grader architecture.
+objective test harness. The one-line fix for all: write ~3 `(query, files, expected_behavior)`
+triples each and run them once before any description or body change. Until that infrastructure
+exists, the [[vault-autoresearch]] HEALTH_DEBT ratchet remains the vault-level proxy for skill
+quality — a skill that sends the loop off-track shows up as raised debt. See [[evals-for-taste]]
+for the pattern, [[llm-as-judge]] for the grader architecture. A second recurring pattern: the
+**§1 "Use to X" → third-person verb** fix has now landed on both `startup-radar` and
+`concert-digest` — worth a quick description pass on the remaining unaudited skills
+(`token-context-management`, `claude-chat-prompt`, `claude-code-prompt`, `claude-cowork-prompt`).
 
 Related: [[skill-authoring-playbook]] · [[skill-audit-worked-example]] · [[skill-trigger-tuning]] ·
 [[evals-for-taste]] · [[vault-autoresearch]] · [[Claude Mastery]].
