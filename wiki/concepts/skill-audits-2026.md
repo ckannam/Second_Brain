@@ -176,17 +176,22 @@ refs/Windows paths, consistent terms, `~8–12` cap justified.
 | `orchestrate-agents` (2026-09-13) | 55 | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | none |
 | `wiki-query` (2026-09-13) | 71 | ✅ | ✅ | 🟡 | ✅ | 🟡 | ✅ | none |
 | `vault-autoresearch` (2026-09-13) | 41 | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | none |
-| `concert-digest` (2026-11-29) | 51 | 🔧 desc | ✅ | ✅ | ✅ | 🟡 | ✅ | §1 3rd-person |
+| `startup-radar` re-audit (2026-10-11) | 198 | 🔧→✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | description + step num |
+| `concert-digest` (2026-11-29) | 51 | 🔧→✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | §1 3rd-person |
 
 (`skill-audit-wiki-query` and `skill-audit-vault-autoresearch` also carry standalone deep-dive
-pages; `startup-radar`'s is [[skill-audit-startup-radar]].)
+pages; `startup-radar`'s is [[skill-audit-startup-radar]], `concert-digest`'s is
+[[skill-audit-concert-digest]].)
 
 **Cross-skill pattern:** the universal gap is **evals (§5)**. Every audited skill lacks an
-objective test harness. The one-line fix for all five: write ~3 `(query, files,
-expected_behavior)` triples each and run them once before any description or body change. Until
-that infrastructure exists, the [[vault-autoresearch]] HEALTH_DEBT ratchet remains the
-vault-level proxy for skill quality — a skill that sends the loop off-track shows up as raised
-debt. See [[evals-for-taste]] for the pattern, [[llm-as-judge]] for the grader architecture.
+objective test harness. The one-line fix for all: write ~3 `(query, files, expected_behavior)`
+triples each and run them once before any description or body change. Until that infrastructure
+exists, the [[vault-autoresearch]] HEALTH_DEBT ratchet remains the vault-level proxy for skill
+quality — a skill that sends the loop off-track shows up as raised debt. See [[evals-for-taste]]
+for the pattern, [[llm-as-judge]] for the grader architecture. A second recurring pattern: the
+**§1 "Use to X" → third-person verb** fix has now landed on both `startup-radar` and
+`concert-digest` — worth a quick description pass on the remaining unaudited skills
+(`token-context-management`, `claude-chat-prompt`, `claude-code-prompt`, `claude-cowork-prompt`).
 
 Related: [[skill-authoring-playbook]] · [[skill-audit-worked-example]] · [[skill-trigger-tuning]] ·
 [[evals-for-taste]] · [[vault-autoresearch]] · [[Claude Mastery]].
