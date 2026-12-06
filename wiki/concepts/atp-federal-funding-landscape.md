@@ -50,6 +50,116 @@ Weekly scan run per the `@cloud` monitoring task. Key findings (web-verified, se
 
 ---
 
+### 🔁 DSIP + AFWERX monitoring note — 2026-11-29
+
+Monthly `@cloud` scan (the Nov 4 first-Wednesday check was missed; this covers it). Web-verified
+against secondary indexers — **DSIP (dodsbirsttr.mil) remains inaccessible via the session proxy,
+so every topic below must be confirmed directly on DSIP before acting.** (Reconciles two concurrent
+autoresearch firings for this date.)
+
+**FY27 Release 2 is LIVE — and the author-contact window is open NOW.** R2 pre-released
+**Nov 4, 2026** (FY27 R1 closed Nov 25); topics **open in DSIP Dec 2, 2026 (8:00 AM ET)** and
+**close Jan 6, 2027 (12:00 PM ET)**. Scale: **83 topics** (60 SBIR + 23 STTR) across seven
+components, **33 of them Direct-to-Phase-II only**. Phase I ceilings $150K–$315K; D2P2 $1.75M–$3M.
+**Direct contact with topic authors (TPOCs) is allowed only during pre-release (now through
+Dec 2)** — so if any R2 topic fits, the window to call the author closes when proposals open.
+*This is the actionable item from this scan.*
+
+**Human-performance topics in FY27 R2: none confirmed as a direct fit** (same finding as R1).
+Known topics skew to quantum sensing, autonomous systems, advanced materials (DAF), missile
+defense (MDA), and spectrum ops / AI-hardware security (DTRA/Army). Nothing on musculoskeletal
+health, physical readiness, wearables, or training-load. Two weak adjacencies only:
+- **DTR27BZ02-NV004** (DTRA) — "Validation & Verification of Computational Modeling of Human Blast
+  Injury on the Battlefield," Phase I ≤ $250K. Human-body biomechanics / injury FEA, but **blast
+  injury**, not routine MSK readiness.
+- **MDA27BZ02-DV009** (MDA) — "Simulated Operator Decision Models," human-machine teaming, not
+  physical performance.
+  *The monthly DSIP release cycle is still not where ATP's direct topic lives.* Directly verify on
+  DSIP after Dec 2 (filter "Air Force" + keyword "human") that no un-indexed 711 HPW topic exists
+  before the Jan 6 deadline.
+
+**ARM27BX01-DP001 — resolved (closing the Oct-11 unresolved flag):** confirmed as an Army SBIR
+Direct-to-Phase-II topic tied to the "G-TEAD USAREUR-AF ACE 27-02: Spectrum Enabled Warfare" xTech
+competition — **electromagnetic spectrum operations, not human performance.** White papers were due
+Oct 23, 2026 on xtech.army.mil. Not relevant to ATP.
+
+**SOCOM standing BAA — pinned → own page [[socom-baa-human-performance]].**
+The vault's "SOCOM rolling BAA for biomedical + human performance" (noted 2026-10-11) is
+**BAA HT9425-23-S-SOC1**, "Extramural Biomedical and Human Performance R&D," open continuously
+**1 Aug 2023 – 31 Jul 2028** (updated annually), administered by **USAMRAA / DHA Contracting
+Activity**. Named research areas include **human performance optimization, force health protection,
+brain health, prolonged field care, early injury intervention, and canine medicine** — ATP's
+**most direct federal fit** and independent of the DSIP cycle. Budgets ~**$2M–$10M over up to
+5 years**, no cost share. **Pre-applications go through eBRAP (ebrap.org) on a rolling basis**;
+invited full proposals ~60 days after invitation; decisions typically within ~180 days.
+⚠️ **Correction to the 2026-10-11 note:** the "discovery@socom.mil" contact **could not be
+verified** in any source this scan — the authoritative path is **eBRAP**, with Engage SOF (Vulcan)
+/ CRADA for the relationship side. (Separate, narrower: **USSOCOM Medical Extraction BAA (MED
+FCD)**, rolling Aug 25 – Dec 31, 2026 via Vulcan — weaker fit.)
+
+**AFWERX Focused Open Topics:** no standalone human-performance FOT found for Nov/Dec 2026. The
+program is shifting from traditional "open topics" to mission-driven Focused Open Topics, and
+AFWERX/SpaceWERX topics now ride inside the unified monthly DoW SBIR/STTR releases (first-Wednesday
+cadence) — already covered by the R2 sweep above. Next pre-release: first Wednesday of Jan 2027
+(FY27 R3).
+
+**Still-open ATP windows (reminder):** the **CHEERS** rolling white-paper window (711th HPW,
+FA2384-24-S-2233) remains open through **Sep 30, 2027**.
+
+*Sources (secondary — verify on primary before acting):* navysbir.com (R2 schedule), sciencedocs.com
++ team-80.com (R2 dates/scale), bwcoconsulting.com & investech-consulting.com (R2 topic index),
+simpler.grants.gov / ebrap.org (SOCOM BAA HT9425-23-S-SOC1, listing d105798f-211e-41bd-9361-46a7f634ea96),
+afwerx.com + DVIDS (AFWERX cadence / 711 HPW background).
+
+---
+
+### 🔁 DSIP + AFWERX monitoring note — 2026-12-06
+
+December first-Wednesday (Dec 3) `@cloud` check. This is a **short status-transition update** on
+top of the detailed 2026-11-29 scan above — the FY27 R2 topic analysis there still stands; only the
+window state has changed. Web-verified against secondary indexers; **DSIP (dodsbirsttr.mil) still
+blocks automated access via the session proxy, so confirm on DSIP directly before acting.**
+
+**FY27 Release 2 is now OPEN (opened Dec 2, 2026 as scheduled).** Proposals **close Jan 6, 2027,
+12:00 PM ET** (one secondary source says Jan 5 for the SBIR 27.BZ side vs Jan 6 for STTR 27.TZ —
+verify the exact topic's deadline on DSIP). Scale confirmed at ~82–83 topics (≈60 SBIR + 23 STTR).
+⚠️ **The topic-author (TPOC) direct-contact window has now CLOSED** (it ran only through the Dec 2
+open) — so the Nov-29 note's "call the author now" action item has expired; any R2 engagement from
+here is through the formal proposal only.
+
+**Human-performance fit in the opened R2 set: still none confirmed.** The opened topics skew to
+heterogeneous swarm control / super-intelligence tracking (Navy), directed energy, autonomous
+systems and advanced materials — consistent with the Nov-29 finding. No musculoskeletal / physical-
+readiness / wearables / training-load topic surfaced. The two weak adjacencies flagged Nov 29
+(DTR27BZ02-NV004 blast-injury FEA; MDA27BZ02-DV009 operator decision models) remain the only
+human-body-adjacent items.
+
+**SOCOM standing BAA — no change.** HT9425-23-S-SOC1 remains open (1 Aug 2023 – 31 Jul 2028); the
+most recent amendment found is **Revised -0004 (28 Jul 2026)** — no December 2026 revision. eBRAP
+(ebrap.org) stays the authoritative rolling-submission path (see [[socom-baa-human-performance]]).
+ATP's most direct standing federal fit; unaffected by the DSIP monthly clock.
+
+**AFWERX:** no standalone human-performance Focused Open Topic opened for December; AFWERX/SpaceWERX
+topics continue to ride inside the unified monthly DoW SBIR/STTR releases (already covered by the R2
+sweep).
+
+**One NC Matching FY2027 — watch for the Dec 14 drop.** The FY2027 Matching solicitation is the
+vault's standing Dec-14 `@cloud` task (not yet posted as of Dec 6). Release-date precedent for
+calibration: **FY2026 released Dec 15, 2025; FY2025 released Oct 18, 2024**; a Sep-2026 NC press note
+said FY2027 solicitations would be "available mid-September 2026," but that passed with no confirmed
+posting. The application window reportedly runs through **Jun 30, 2027**. Check
+commerce.nc.gov/grants-incentives/technology-funds/one-north-carolina-small-business-program directly
+around Dec 14. (NC-state lane — details in [[atp-nc-nondilutive-funding]].)
+
+**Next check:** **first Wednesday of January 2027 (Jan 7)** = FY27 **Release 3** pre-release. *No new
+ATP-side federal action this cycle; the standing windows (CHEERS rolling to Sep 30 2027; SOCOM BAA
+rolling to Jul 2028) are the live vehicles.*
+
+*Sources (secondary — verify on primary before acting):* navysbir.com (DON27R2 topic pages / open
+Dec 2–close Jan 6), bwcoconsulting.com + investech-consulting.com (R2 scale 82–83 topics),
+thegrantindex.com (SBIR 27.BZ Jan 5 vs STTR 27.TZ Jan 6 caveat), ebrap.org (SOCOM BAA
+HT9425-23-S-SOC1 Revised -0004, 28 Jul 2026), commerce.nc.gov (One NC release-date precedent).
+
 ---
 
 ## 0. The three moves that actually matter for ATP (prioritized)
@@ -255,6 +365,11 @@ file an Army SBIR/STTR Phase I (≤$300K) Mar 4–Apr 30, 2027.
 - **Snapshot:** AFWERX's Focused Open Topic model is new and its topic mix shifts monthly; Tech Tuesday's
   reopen date is undetermined; DoD naming (DoW) is mid-transition.
 
+**Monitoring cadence:** the recurring first-Wednesday DSIP check and every dated window above are
+consolidated into one scheduling overlay — [[atp-funding-monitoring-cadence]] — which the `@cloud`
+monitor orients off before diving into this page.
+
 Related: [[athletic-training-portal]] · [[atp-competitive-analysis]] · [[atp-nc-nondilutive-funding]]
-· [[atp-nondilutive-funding-plan-2026-11]] · [[atp-dod-federal-landscape-2026]] · [[xtech-search]]
-· [[Barbara Knight]] · [[Frank Schwagel]] · [[dorm room fund]] · [[capital-strategy]] · [[Job Search]] · [[cole]]
+· [[atp-funding-monitoring-cadence]] · [[atp-nondilutive-funding-plan-2026-11]]
+· [[atp-dod-federal-landscape-2026]] · [[xtech-search]]
+· [[socom-baa-human-performance]] · [[Barbara Knight]] · [[Frank Schwagel]] · [[dorm room fund]] · [[capital-strategy]] · [[Job Search]] · [[cole]]

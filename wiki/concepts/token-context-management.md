@@ -69,4 +69,4 @@ install only the one or two packs you actually use rather than dumping every con
 `CLAUDE.md`. This vault collapses all of this into CLAUDE.md/[[instructions-as-code|AGENTS.md]]; the
 layer distinction is a cleaner mental model even without adopting ECC's tooling.
 
-Related: [[claude-code-memory]], [[claude-code-hooks]], [[claude-code-subagents]], [[claude-code-agent-teams]], [[context-anxiety]], [[skills-vs-subagents]], [[ecc]], [[mcp]], [[instructions-as-code]].
+Related: [[claude-code-memory]], [[claude-code-hooks]], [[claude-code-subagents]], [[claude-code-agent-teams]], [[context-anxiety]], [[skills-vs-subagents]], [[ecc]], [[mcp]], [[instructions-as-code]] · [[skill-audit-token-context-management]] (2026-12-06 skill audit).

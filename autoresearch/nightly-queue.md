@@ -1,61 +1,78 @@
-# AutoResearch nightly queue — 2026-11-08 (Sunday weekly run)
+# AutoResearch nightly queue — 2026-12-06 (Sunday weekly run)
 
 Regenerated each run from `tasks/index.md` Open items (this file is an output, never an input).
 Cadence gate: `TZ=America/New_York date +%u` → `7` (Sunday) → full loop runs.
+
+> **⚠️ Two things happened tonight — both handled on this one branch.**
+>
+> **(1) PR pileup → this branch is a CONSOLIDATING SUPERSET.** Eight autoresearch PRs (**#31–#38**,
+> weekly 2026-10-18 → 2026-11-29) are open and **unmerged on `main`**, each an *independent* fork
+> re-doing similar DSIP + concert-digest work. Rather than open a 9th duplicate (worsening exactly
+> the pileup the weekly cadence was created to prevent), tonight's branch is forked **on top of #38**
+> (the most complete) and inherits all its work. **The morning PR supersedes #31–#38** — merging it
+> lands the whole cumulative chain; the older PRs can then be closed.
+>
+> **(2) This date fired twice (concurrent firings), like 2026-11-29.** The other firing produced a
+> separate `night-2026-12-06` on origin (based on `main`, not #38) that audited a *different* skill
+> (`token-context-management`) and created a *different* MODE B page (`xtech-search`). The two were
+> reconciled into this one branch via `git merge` (union merge drivers + hand-resolved the two real
+> conflicts), keeping both firings' distinct deliverables and the more accurate text where they
+> overlapped (SOCOM BAA = Revised-0004/eBRAP, not the other firing's Revised-0003/discovery@socom.mil).
 
 ## Phase 0 baseline
 
 - **HEALTH_DEBT = 0** (orphans 0 × 3, missing_from_index 0 × 2, stale_claims 0 × 1).
 - Pre-existing objective defect set: **empty**. Soft signals only (dangling wikilinks to
-  `@local`/`@human` CRM pages + stub pages — unscored, not cloud-fixable).
+  `@local`/`@human` CRM/stub pages — unscored, not cloud-fixable).
 
 ## Phase 1 fast-track heals (→ main, auto-merged)
 
-**None.** HEALTH_DEBT is already 0 on `main`; no structural heal to fast-track tonight.
+**None.** HEALTH_DEBT is already 0 on `main`. (Phase 0/1 could not push to `main` — the session
+auto-mode classifier denied the `main` push — so they ride this branch/PR per `program.md`'s
+"push rejected → re-target onto the night branch" rule.)
 
-## Phase 2 build — Selected (@cloud, 2 items)
+## Phase 2 build — DONE (reconciled union of both firings)
 
-1. **🔁 @cloud DSIP + AFWERX Nov 2026 monitoring check** (first Wednesday of November was
-   Nov 5, 2026 — one check overdue). The Oct 11 progress note confirmed FY27 R1 is open
-   (Oct 28 – Nov 25, 2026) with no 711 HPW topic; the November first-Wednesday check is for
-   AFWERX Focused Open Topics and SOCOM OSBP BAA updates. Web-search DSIP, AFWERX, and
-   SOCOM channels for any new human-performance FOTs or OSBP updates.
-   **Deliverable:** update `wiki/concepts/atp-federal-funding-landscape.md` with verified
-   findings and a dated Nov 2026 monitoring note. Progress note on task.
+1. **🔁 @cloud DSIP + AFWERX monitoring check — December 2026.** Status-transition update on top of
+   #38's detailed Nov-29 scan: **FY27 R2 opened Dec 2 on schedule**, closes Jan 5/6 2027; the TPOC
+   author-contact window has now **closed**; **still no human-performance fit**; SOCOM BAA unchanged
+   (Revised -0004, 28 Jul 2026). Folded in the other firing's useful One-NC release-date precedent
+   (FY2026 Dec 15 2025 / FY2025 Oct 18 2024). → [[atp-federal-funding-landscape]] §2026-12-06.
 
-2. **@cloud Skill audit — `concert-digest` SKILL.md** (Improve + general skills).
-   `concert-digest` is one of the remaining unaudited vault skills (no dedicated audit page
-   exists; the other unaudited ones are `token-context-management`, and the 3 prompt skills).
-   Apply the [[skill-authoring-playbook]] 6-section checklist; apply any structural
-   no-behavior-change fixes; create `wiki/concepts/skill-audit-concert-digest.md` audit
-   record + update `skill-audits-2026.md` running scoreboard.
-   **Deliverable:** dedicated audit wiki page, any safe structural fixes to SKILL.md, indexed,
-   reciprocally linked. Progress note on task. Review lane.
+2. **@cloud Skill audits (Improve + general skills) — two this cycle.**
+   - **`concert-digest`** — inherited complete from #38 (§1 third-person fix;
+     [[skill-audit-concert-digest]]). Not re-run.
+   - **`token-context-management`** — from the concurrent firing: §1/§2/§4 clean, §3/§6 aging-constant
+     risk flagged, §5 evals recommended, 0 structural fixes. [[skill-audit-token-context-management]].
+   - Both rows merged into the [[skill-audits-2026]] scoreboard.
 
-## Phase 4 MODE B (planned)
+## Phase 4 MODE B — DONE (two generative pages, one per firing, both kept)
 
-- One generative enrichment proposal chosen after Phase 2 — target: a new concept page
-  that consolidates the ATP funding landscape research into a reusable strategic framework
-  page, OR a source-seeking proposal for the highest-gap topic surfaced in the build.
+- **[[atp-funding-monitoring-cadence]]** (this firing) — a "what to check, when" scheduling overlay
+  consolidating the recurring first-Wednesday DSIP clock + rolling SOCOM/CHEERS/ARL windows + the
+  dated windows scattered across the three ATP funding lane pages. New-page test: a distinct,
+  reusable hub no existing page owned.
+- **[[xtech-search]]** (concurrent firing) — filled the previously-indexed-but-missing xTech|Search
+  entity page (Army Applications Lab prize competition; ATP eligibility + framing). Legitimate
+  stub-fill of a page many others already linked.
 
 ## Considered but skipped this run (with reason)
 
-- **Train skills — Skill Creator A/B eval run** (@cloud): interactive eval run needs Cole.
-  Not cloud-doable unattended.
-- **Prompt max — eval-test 3 prompt-architect skills** (@cloud): interactive baseline
-  measurement needed. Not unattended-doable.
-- **Skill max — Skill Creator A/B eval run** (@cloud): same interactive-eval blocker.
-- **Build the source-seeking (MODE B) rung** (@cloud): design proposed 2026-09-13; wiring
-  into `program.md` is Cole's call. No new cloud-doable deliverable tonight.
-- **🔁 @cloud Read One NC Matching FY2027 solicitation** (@cloud): releases Dec 14, 2026 —
-  not yet available.
-- **Tune HEALTH_DEBT weights / add metrics** (@cloud): would touch frozen `score.py`. Also
-  HEALTH_DEBT = 0 tonight — no urgency.
-- **Try autoresearch loop hands-on** (@cloud): requires external GPU + spending. Ineligible.
+- **🔁 @cloud Read the One NC Matching FY2027 solicitation** — releases **Dec 14, 2026**; today is
+  Dec 6, so not yet available. Re-queue after Dec 14. (Release-date precedent captured in the Dec-6
+  monitoring note.)
+- **@cloud Train skills / Prompt max / Skill max — Skill Creator A/B eval run**: interactive eval
+  run needs Cole at the keyboard. Not cloud-doable unattended.
+- **@cloud Build the source-seeking (MODE B) rung**: wiring into `program.md` is a loop-brain edit =
+  Cole's call (@human-gated).
+- **@cloud Tune HEALTH_DEBT weights / add metrics**: would touch the **frozen** `score.py`. Also
+  HEALTH_DEBT = 0 tonight.
+- **@cloud Try autoresearch loop hands-on**: requires external GPU rental + spending — ineligible.
 
 ## Not eligible this run (for reference — @local or @human)
 
-All `@local` and `@human` items (xTech white paper, One NC claim, Fulbright deadlines &
-materials, Neuro pipeline & accounts, CRM enrichment, finance decisions, Uship, Claude Corps
-application steps, password holder, IG/YouTube exports, Solace/Atlanta Ventures follow-ups,
-SOFWERX join, Barbara Knight email, etc.) are ineligible for the cloud lane.
+All `@local` and `@human` items (xTech white paper, One NC claim, eligibility unknowns, Duke I&E /
+NC-COMP / SBTDC, NSF/NC IDEA submissions, Fulbright deadlines & materials, Neuro pipeline &
+accounts, CRM enrichment, finance decisions, Uship, Claude Corps application steps, password holder,
+IG/YouTube exports, Solace/Atlanta Ventures follow-ups, SOFWERX join, Barbara Knight email, etc.)
+are ineligible for the cloud lane and were not attempted.

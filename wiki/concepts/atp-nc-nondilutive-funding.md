@@ -183,5 +183,5 @@ controls, validation dataset summary) · **Cole** = research, compliance checks,
 - **NV068 Phase I amount — RESOLVED: $315K ceiling / $314,168 proposed** (Drive cost volume).
 
 Related: [[atp-nondilutive-funding-plan-2026-11]] · [[athletic-training-portal]] ·
-[[atp-federal-funding-landscape]] · [[xtech-search]] · [[atp-competitive-analysis]] ·
-[[dorm room fund]] · [[capital-strategy]] · [[Job Search]] · [[cole]]
+[[atp-federal-funding-landscape]] · [[atp-funding-monitoring-cadence]] · [[xtech-search]] ·
+[[atp-competitive-analysis]] · [[dorm room fund]] · [[capital-strategy]] · [[Job Search]] · [[cole]]
