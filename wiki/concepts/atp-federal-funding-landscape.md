@@ -113,6 +113,48 @@ afwerx.com + DVIDS (AFWERX cadence / 711 HPW background).
 
 ---
 
+### 🔁 DSIP + AFWERX monitoring note — 2026-12-06
+
+December first-Wednesday (Dec 3) `@cloud` check. This is a **short status-transition update** on
+top of the detailed 2026-11-29 scan above — the FY27 R2 topic analysis there still stands; only the
+window state has changed. Web-verified against secondary indexers; **DSIP (dodsbirsttr.mil) still
+blocks automated access via the session proxy, so confirm on DSIP directly before acting.**
+
+**FY27 Release 2 is now OPEN (opened Dec 2, 2026 as scheduled).** Proposals **close Jan 6, 2027,
+12:00 PM ET** (one secondary source says Jan 5 for the SBIR 27.BZ side vs Jan 6 for STTR 27.TZ —
+verify the exact topic's deadline on DSIP). Scale confirmed at ~82–83 topics (≈60 SBIR + 23 STTR).
+⚠️ **The topic-author (TPOC) direct-contact window has now CLOSED** (it ran only through the Dec 2
+open) — so the Nov-29 note's "call the author now" action item has expired; any R2 engagement from
+here is through the formal proposal only.
+
+**Human-performance fit in the opened R2 set: still none confirmed.** The opened topics skew to
+heterogeneous swarm control / super-intelligence tracking (Navy), directed energy, autonomous
+systems and advanced materials — consistent with the Nov-29 finding. No musculoskeletal / physical-
+readiness / wearables / training-load topic surfaced. The two weak adjacencies flagged Nov 29
+(DTR27BZ02-NV004 blast-injury FEA; MDA27BZ02-DV009 operator decision models) remain the only
+human-body-adjacent items.
+
+**SOCOM standing BAA — no change.** HT9425-23-S-SOC1 remains open (1 Aug 2023 – 31 Jul 2028); the
+most recent amendment found is **Revised -0004 (28 Jul 2026)** — no December 2026 revision. eBRAP
+(ebrap.org) stays the authoritative rolling-submission path (see [[socom-baa-human-performance]]).
+ATP's most direct standing federal fit; unaffected by the DSIP monthly clock.
+
+**AFWERX:** no standalone human-performance Focused Open Topic opened for December; AFWERX/SpaceWERX
+topics continue to ride inside the unified monthly DoW SBIR/STTR releases (already covered by the R2
+sweep).
+
+**Next check:** **first Wednesday of January 2027 (Jan 7)** = FY27 **Release 3** pre-release — and
+separately, the **One NC Matching FY2027 solicitation releases Dec 14, 2026** (its own `@cloud` task,
+not yet available tonight). *No new ATP-side action this cycle; the standing windows (CHEERS rolling
+to Sep 30 2027; SOCOM BAA rolling to Jul 2028) are the live vehicles.*
+
+*Sources (secondary — verify on primary before acting):* navysbir.com (DON27R2 topic pages / open
+Dec 2–close Jan 6), bwcoconsulting.com + investech-consulting.com (R2 scale 82–83 topics),
+thegrantindex.com (SBIR 27.BZ Jan 5 vs STTR 27.TZ Jan 6 caveat), ebrap.org (SOCOM BAA
+HT9425-23-S-SOC1 Revised -0004, 28 Jul 2026).
+
+---
+
 ## 0. The three moves that actually matter for ATP (prioritized)
 
 1. **xTech|Search 10 — submit a 3-page white paper by Oct 19, 2026, 5:00 p.m. ET** ✅verified.
