@@ -143,15 +143,22 @@ ATP's most direct standing federal fit; unaffected by the DSIP monthly clock.
 topics continue to ride inside the unified monthly DoW SBIR/STTR releases (already covered by the R2
 sweep).
 
-**Next check:** **first Wednesday of January 2027 (Jan 7)** = FY27 **Release 3** pre-release — and
-separately, the **One NC Matching FY2027 solicitation releases Dec 14, 2026** (its own `@cloud` task,
-not yet available tonight). *No new ATP-side action this cycle; the standing windows (CHEERS rolling
-to Sep 30 2027; SOCOM BAA rolling to Jul 2028) are the live vehicles.*
+**One NC Matching FY2027 — watch for the Dec 14 drop.** The FY2027 Matching solicitation is the
+vault's standing Dec-14 `@cloud` task (not yet posted as of Dec 6). Release-date precedent for
+calibration: **FY2026 released Dec 15, 2025; FY2025 released Oct 18, 2024**; a Sep-2026 NC press note
+said FY2027 solicitations would be "available mid-September 2026," but that passed with no confirmed
+posting. The application window reportedly runs through **Jun 30, 2027**. Check
+commerce.nc.gov/grants-incentives/technology-funds/one-north-carolina-small-business-program directly
+around Dec 14. (NC-state lane — details in [[atp-nc-nondilutive-funding]].)
+
+**Next check:** **first Wednesday of January 2027 (Jan 7)** = FY27 **Release 3** pre-release. *No new
+ATP-side federal action this cycle; the standing windows (CHEERS rolling to Sep 30 2027; SOCOM BAA
+rolling to Jul 2028) are the live vehicles.*
 
 *Sources (secondary — verify on primary before acting):* navysbir.com (DON27R2 topic pages / open
 Dec 2–close Jan 6), bwcoconsulting.com + investech-consulting.com (R2 scale 82–83 topics),
 thegrantindex.com (SBIR 27.BZ Jan 5 vs STTR 27.TZ Jan 6 caveat), ebrap.org (SOCOM BAA
-HT9425-23-S-SOC1 Revised -0004, 28 Jul 2026).
+HT9425-23-S-SOC1 Revised -0004, 28 Jul 2026), commerce.nc.gov (One NC release-date precedent).
 
 ---
 

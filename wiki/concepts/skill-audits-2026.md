@@ -168,7 +168,7 @@ refs/Windows paths, consistent terms, `~8–12` cap justified.
 
 ---
 
-## Summary across all audited skills
+## Summary across all audited skills (updated 2026-12-06)
 
 | Skill | Lines | §1 Desc | §2 Disclosure | §3 Concise | §4 Freedom | §5 Evals | §6 Anti-patterns | Fixed |
 |---|---|---|---|---|---|---|---|---|
@@ -178,10 +178,12 @@ refs/Windows paths, consistent terms, `~8–12` cap justified.
 | `vault-autoresearch` (2026-09-13) | 41 | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | none |
 | `startup-radar` re-audit (2026-10-11) | 198 | 🔧→✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | description + step num |
 | `concert-digest` (2026-11-29) | 51 | 🔧→✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | §1 3rd-person |
+| `token-context-management` (2026-12-06) | 51 | ✅ | ✅ | 🟡 | ✅ | 🟡 | 🟡 | none |
 
 (`skill-audit-wiki-query` and `skill-audit-vault-autoresearch` also carry standalone deep-dive
 pages; `startup-radar`'s is [[skill-audit-startup-radar]], `concert-digest`'s is
-[[skill-audit-concert-digest]].)
+[[skill-audit-concert-digest]], `token-context-management`'s is
+[[skill-audit-token-context-management]].)
 
 **Cross-skill pattern:** the universal gap is **evals (§5)**. Every audited skill lacks an
 objective test harness. The one-line fix for all: write ~3 `(query, files, expected_behavior)`
@@ -191,7 +193,15 @@ quality — a skill that sends the loop off-track shows up as raised debt. See [
 for the pattern, [[llm-as-judge]] for the grader architecture. A second recurring pattern: the
 **§1 "Use to X" → third-person verb** fix has now landed on both `startup-radar` and
 `concert-digest` — worth a quick description pass on the remaining unaudited skills
-(`token-context-management`, `claude-chat-prompt`, `claude-code-prompt`, `claude-cowork-prompt`).
+(`claude-chat-prompt`, `claude-code-prompt`, `claude-cowork-prompt`).
+
+**New pattern (2026-12-06):** `token-context-management` adds a second type of §3/§6 risk:
+**aging implementation constants** — specific paths and size limits that come from a dated
+[[claude-code-memory]] snapshot. As the vault matures, skills that quote numerical constants or
+internal file paths will need periodic freshness checks (per AGENTS.md snapshot rule). Consider
+adding a "verify against current Claude Code docs" note to any skill section that quotes
+versioned constants. See [[skill-audit-token-context-management]] for the full findings.
 
 Related: [[skill-authoring-playbook]] · [[skill-audit-worked-example]] · [[skill-trigger-tuning]] ·
-[[evals-for-taste]] · [[vault-autoresearch]] · [[Claude Mastery]].
+[[evals-for-taste]] · [[vault-autoresearch]] · [[Claude Mastery]] ·
+[[skill-audit-token-context-management]].
