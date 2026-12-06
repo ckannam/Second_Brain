@@ -358,6 +358,11 @@ file an Army SBIR/STTR Phase I (≤$300K) Mar 4–Apr 30, 2027.
 - **Snapshot:** AFWERX's Focused Open Topic model is new and its topic mix shifts monthly; Tech Tuesday's
   reopen date is undetermined; DoD naming (DoW) is mid-transition.
 
+**Monitoring cadence:** the recurring first-Wednesday DSIP check and every dated window above are
+consolidated into one scheduling overlay — [[atp-funding-monitoring-cadence]] — which the `@cloud`
+monitor orients off before diving into this page.
+
 Related: [[athletic-training-portal]] · [[atp-competitive-analysis]] · [[atp-nc-nondilutive-funding]]
-· [[atp-nondilutive-funding-plan-2026-11]] · [[atp-dod-federal-landscape-2026]] · [[xtech-search]]
+· [[atp-funding-monitoring-cadence]] · [[atp-nondilutive-funding-plan-2026-11]]
+· [[atp-dod-federal-landscape-2026]] · [[xtech-search]]
 · [[socom-baa-human-performance]] · [[Barbara Knight]] · [[Frank Schwagel]] · [[dorm room fund]] · [[capital-strategy]] · [[Job Search]] · [[cole]]

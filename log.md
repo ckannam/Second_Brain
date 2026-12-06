@@ -1740,3 +1740,18 @@ into one clean set via `git merge`: kept a single SOCOM page [[socom-baa-human-p
 one [[skill-audit-concert-digest]], one merged [[atp-federal-funding-landscape]] §2026-11-29
 monitoring note, and deduped `index.md` / [[skill-audits-2026]] / `tasks/index.md` / `nightly-queue.md`.
 HEALTH_DEBT = 0 throughout. One morning PR covers the combined review-lane work.
+
+## [2026-12-06] autoresearch | AutoResearch night — Dec monitoring + cadence page (supersedes #31–#38)
+Sunday weekly run. **Discovered a PR pileup:** 8 autoresearch PRs (#31–#38, weekly 2026-10-18 →
+2026-11-29) open and unmerged on `main`, each an *independent* fork re-doing similar DSIP +
+concert-digest work. Rather than open a 9th duplicate, forked tonight's branch **on top of #38**
+(the most complete) as a consolidating superset and added only the genuinely-new delta. Phase 0:
+HEALTH_DEBT = 0, empty defect set (Phase 0/1 also could not push to `main` — auto-mode denied the
+push — so they ride this branch). Phase 2 build: a short DSIP/AFWERX **Dec 2026** status-transition
+note on [[atp-federal-funding-landscape]] (FY27 R2 opened Dec 2, TPOC window now closed, Jan 5/6
+close, still no human-performance fit; SOCOM BAA unchanged). The `concert-digest` audit was inherited
+from #38 (already complete) — not re-run. Phase 4 MODE B: new concept page
+[[atp-funding-monitoring-cadence]] — a "what to check, when" scheduling overlay consolidating the
+recurring first-Wednesday DSIP clock + rolling windows + the dated windows scattered across the three
+ATP funding lane pages. Indexed + reciprocally linked. HEALTH_DEBT = 0 throughout. One morning PR;
+flagged to supersede #31–#38.

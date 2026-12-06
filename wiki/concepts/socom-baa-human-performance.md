@@ -87,5 +87,6 @@ the 2026-11-29 autoresearch DSIP/AFWERX scan (see [[atp-federal-funding-landscap
 eBRAP pinned as the authoritative pre-application channel, correcting the earlier
 "discovery@socom.mil" note.
 
-Related: [[atp-federal-funding-landscape]] · [[athletic-training-portal]] · [[Frank Schwagel]] ·
+Related: [[atp-federal-funding-landscape]] · [[atp-funding-monitoring-cadence]] ·
+[[athletic-training-portal]] · [[Frank Schwagel]] ·
 [[Jaylen Coleman]] · [[atp-competitive-analysis]] · [[Job Search]] · [[JHTV]]
