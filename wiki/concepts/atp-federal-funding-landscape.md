@@ -50,6 +50,26 @@ Weekly scan run per the `@cloud` monitoring task. Key findings (web-verified, se
 
 ---
 
+### 🔁 DSIP + AFWERX monitoring note — 2026-12-06
+
+Weekly scan run per the `@cloud` monitoring task. First Wednesday of December was Dec 2, 2026 (FY27 Release 2 opened that day). Key findings (web-verified, secondary sources):
+
+**FY27 Release 2 status:** Pre-released Nov 4, 2026; **topics opened Dec 2, 2026 ✅** (confirmed by secondary tracker BW&CO). 83 topics total (60 SBIR, 23 STTR) across 7 components. **Proposals due January 6, 2027, 12:00 PM ET** (SBIR, Topic 27.BZ); Grant Index lists STTR closing as January 6 also (verify DSIP directly). Direct topic-author contact window closed Dec 2 — Q&A through DSIP only now.
+
+**Human performance topics in FY27 R2: NONE confirmed from secondary sources.** Available summaries surfaced Navy (NV-series), DAF direct-to-Phase II (DV-series), and logistics/sensing topics. No Army 711 HPW or AFWERX Focused Open Topic in the human-performance space identified. *Caveat: Only secondary indexers available; DSIP direct search is authoritative. Check dodsbirsttr.mil for current full topic list under Department of the Air Force and Department of the Army.*
+
+**AFWERX Focused Open Topics (December):** No human-performance Focused Open Topic found as of Dec 6. AFWERX published a SBIR/STTR Reauthorization Q&A (Apr 23, 2026) noting the transition to Focused Open Topic model. Consistent with prior checks: human-performance FOTs have not appeared in the monthly pre-release cycle. Continue monthly first-Wednesday checks.
+
+**SOCOM OSBP BAA (HT9425-23-S-SOC1):** Still the standing FY23–FY28 BAA accepting rolling submissions through July 31, 2028. Latest confirmed revision: Revised-0003 (dated July 2025). Covers human performance optimization, prolonged field care, damage control resuscitation, canine performance, brain health. No December 2026 amendment confirmed. Submit via discovery@socom.mil or Engage SOF (Vulcan).
+
+**One NC Matching FY2027 solicitation:** State press release (Sep 2026) said solicitations would be "available mid-September 2026" — that date has passed with no confirmation of publication. Historical precedent: FY2026 Matching solicitation released December 15, 2025; FY2025 released October 18, 2024. The FY2027 application window reportedly runs through June 30, 2027. **Action: check commerce.nc.gov/grants-incentives/technology-funds/one-north-carolina-small-business-program directly — it may be live now or drop Dec 14 (the task's target date).** No documents yet surfaced by web search.
+
+**xTech|Search 10:** Finalists (~20) are in the Jan 18–29, 2027 virtual-pitch window; finals Mar 2–4, 2027 (eMerge Americas, Miami). xTech|Kinetic Reach also mentioned in a secondary source for a "Dec 2026 window" — not independently confirmed; check xtech.army.mil.
+
+**Next monthly check:** First Wednesday of January 2027 (Jan 7) for FY27 Release 3 pre-release.
+
+---
+
 ---
 
 ## 0. The three moves that actually matter for ATP (prioritized)

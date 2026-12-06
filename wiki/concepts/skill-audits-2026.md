@@ -144,21 +144,30 @@ fixes applied or needed.
 
 ---
 
-## Summary across all audited skills (2026-09-13)
+## Summary across all audited skills (updated 2026-12-06)
 
 | Skill | Lines | §1 Desc | §2 Disclosure | §3 Concise | §4 Freedom | §5 Evals | §6 Anti-patterns | Fixed |
 |---|---|---|---|---|---|---|---|---|
 | `startup-radar` (2026-08-08) | 198 | ✅ | ✅ | ✅ | ✅ | 🟡 | 🔧 path | Step 7 path |
-| `orchestrate-agents` | 55 | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | none |
-| `wiki-query` | 71 | ✅ | ✅ | 🟡 | ✅ | 🟡 | ✅ | none |
-| `vault-autoresearch` | 41 | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | none |
+| `orchestrate-agents` (2026-09-13) | 55 | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | none |
+| `wiki-query` (2026-09-13) | 71 | ✅ | ✅ | 🟡 | ✅ | 🟡 | ✅ | none |
+| `vault-autoresearch` (2026-09-13) | 41 | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | none |
+| `token-context-management` (2026-12-06) | 51 | ✅ | ✅ | 🟡 | ✅ | 🟡 | 🟡 | none |
 
 **Cross-skill pattern:** the universal gap is **evals (§5)**. Every audited skill lacks an
-objective test harness. The one-line fix for all four: write ~3 `(query, files,
+objective test harness. The one-line fix for all five: write ~3 `(query, files,
 expected_behavior)` triples each and run them once before any description or body change. Until
 that infrastructure exists, the [[vault-autoresearch]] HEALTH_DEBT ratchet remains the
 vault-level proxy for skill quality — a skill that sends the loop off-track shows up as raised
 debt. See [[evals-for-taste]] for the pattern, [[llm-as-judge]] for the grader architecture.
 
+**New pattern (2026-12-06):** `token-context-management` adds a second type of §3/§6 risk:
+**aging implementation constants** — specific paths and size limits that come from a dated
+[[claude-code-memory]] snapshot. As the vault matures, skills that quote numerical constants or
+internal file paths will need periodic freshness checks (per AGENTS.md snapshot rule). Consider
+adding a "verify against current Claude Code docs" note to any skill section that quotes
+versioned constants. See [[skill-audit-token-context-management]] for the full findings.
+
 Related: [[skill-authoring-playbook]] · [[skill-audit-worked-example]] · [[skill-trigger-tuning]] ·
-[[evals-for-taste]] · [[vault-autoresearch]] · [[Claude Mastery]].
+[[evals-for-taste]] · [[vault-autoresearch]] · [[Claude Mastery]] ·
+[[skill-audit-token-context-management]].
