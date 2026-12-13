@@ -50,6 +50,20 @@ Weekly scan run per the `@cloud` monitoring task. Key findings (web-verified, se
 
 ---
 
+### 🔁 DSIP + AFWERX monitoring note — 2026-12-13
+
+Monthly scan (covering Nov–Dec 2026 gap; Nov 8 run was incomplete). Key findings — secondary sources unless noted; verify on primary before acting.
+
+**DSIP FY27 Release 2:** Pre-released Nov 4, 2026 (primary: navysbir.com instruction docs dated 11/4/26 + 12/7/26). Open Dec 2, 2026; proposals due **Jan 6, 2027, 12:00 PM ET**. 83+ topics across DoW components (60 SBIR, 23 STTR; ~33 D2P2 only). **No human performance, 711 HPW, aircrew readiness, or biomechanics topic identified.** Topic makeup mirrors R1 (hypersonics, directed energy, UAS, electronics). ⚠️ Secondary trackers only (bwcoconsulting.com, investech-consulting.com, rallyprop.com) — verify full topic list on dodsbirsttr.mil before Jan 6 to confirm no unindexed human-performance topic.
+
+**AFWERX Focused Open Topics:** FY27 R1 (Oct 28 – Nov 25, 2026) closed with no human performance topic. No new FOT for human performance confirmed in December. AFRL/RH (Human Effectiveness directorate — 711 HPW) covers human-machine teaming, biomedical sensing, and cognitive sciences but has not published a Focused Open Topic for those areas. **Next watch point:** first Wednesday of January 2027 (FY27 R2 FOT pre-release). The CHEERS rolling white-paper window to 711 HPW (open to Sep 30, 2027) remains the best near-term AF channel.
+
+**SOCOM biomedical + human performance BAA — contact clarification ⚠️:** BAA number **HT9425-23-S-SOC1** (FY23–FY28, closing Jul 31, 2028) received a formal amendment July 29, 2026. Scope unchanged: human performance optimization, brain health, canine research. **Important correction from prior note:** `discovery@socom.mil` (Ms. Cleao Martin) is the SOFWERX/Innovation Cycles point of contact, **not** the BAA contact. Correct BAA contacts: `BAAST20@socom.mil` (admin); `help@eBRAP.org` (Grants.gov agency contact). ATP should use `BAAST20@socom.mil` for a capability inquiry or proposal.
+
+**xTech|Search 10 update:** White-paper window closed Oct 19, 2026. Semifinalist list not yet published as of Dec 13. Virtual pitches scheduled Jan 2027; winner announced March 4, 2027. Human performance / wearables is a listed topic area; no specific biomechanics company advance confirmed in secondary sources.
+
+**ARM27BX01-DP001 (Oct 23 Army topic from prior note):** Unverified — could not confirm publication or outcome on primary sources. Treat as unresolved; check armysbir.army.mil directly.
+
 ---
 
 ## 0. The three moves that actually matter for ATP (prioritized)

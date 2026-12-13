@@ -65,3 +65,7 @@ ts	mode	target	debt_before	debt_after	status	note
 2026-09-13T06:13	B	tasks/index.md (Sourcing & verification)	0	0	keep	MODE B-src first live run: 1 source-to-ingest proposal (Code with Claude 2026 -> refresh claude-code-memory/subagents/agent-teams); @human verify vs primary sources
 2026-11-08T01:12	A	(none)	0	0	skip	Phase-0 baseline HEALTH_DEBT=0, empty defect set; no Phase-1 fast-track heals needed tonight
 2026-12-13T06:11	A	(none)	0	0	skip	Phase-0 baseline HEALTH_DEBT=0, empty defect set; no Phase-1 fast-track heals needed tonight
+2026-12-13T06:11	build	wiki/concepts/atp-federal-funding-landscape.md	0	0	keep	Dec 2026 monitoring: FY27 R2 open Dec 2–Jan 6 no HPW topic; AFWERX no FOT; SOCOM BAA contact corrected; xTech semifinalists pending
+2026-12-13T06:11	build	wiki/concepts/skill-audit-concert-digest.md	0	0	keep	concert-digest skill audit: §1 fixed description to third-person; §5 3 eval recommendations; skill healthy; scoreboard updated
+2026-12-13T06:11	A	(build check)	0	0	skip	HEALTH_DEBT 0 after Phase 2 build; no build-introduced debt
+2026-12-13T06:11	B	wiki/entities/first-round-capital.md	0	0	keep	MODE B: new entity page filling dangling [[first round capital]] link; seed VC context for DRF/Cole VC track; reciprocal link from dorm-room-fund + index

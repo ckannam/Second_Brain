@@ -144,21 +144,26 @@ fixes applied or needed.
 
 ---
 
-## Summary across all audited skills (2026-09-13)
+## Summary across all audited skills (updated 2026-12-13)
 
 | Skill | Lines | §1 Desc | §2 Disclosure | §3 Concise | §4 Freedom | §5 Evals | §6 Anti-patterns | Fixed |
 |---|---|---|---|---|---|---|---|---|
 | `startup-radar` (2026-08-08) | 198 | ✅ | ✅ | ✅ | ✅ | 🟡 | 🔧 path | Step 7 path |
-| `orchestrate-agents` | 55 | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | none |
-| `wiki-query` | 71 | ✅ | ✅ | 🟡 | ✅ | 🟡 | ✅ | none |
-| `vault-autoresearch` | 41 | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | none |
+| `orchestrate-agents` (2026-09-13) | 55 | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | none |
+| `wiki-query` (2026-09-13) | 71 | ✅ | ✅ | 🟡 | ✅ | 🟡 | ✅ | none |
+| `vault-autoresearch` (2026-09-13) | 41 | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | none |
+| `concert-digest` (2026-12-13) | 51 | 🔧 Fixed | ✅ | ✅ | ✅ | 🟡 | ✅ | description → third-person |
 
-**Cross-skill pattern:** the universal gap is **evals (§5)**. Every audited skill lacks an
-objective test harness. The one-line fix for all four: write ~3 `(query, files,
-expected_behavior)` triples each and run them once before any description or body change. Until
-that infrastructure exists, the [[vault-autoresearch]] HEALTH_DEBT ratchet remains the
-vault-level proxy for skill quality — a skill that sends the loop off-track shows up as raised
-debt. See [[evals-for-taste]] for the pattern, [[llm-as-judge]] for the grader architecture.
+**Cross-skill pattern:** the universal gap remains **evals (§5)**. Every audited skill lacks an
+objective test harness. Write ~3 `(query, files, expected_behavior)` triples each and run them
+once before any description or body change. Until that infrastructure exists, the
+[[vault-autoresearch]] HEALTH_DEBT ratchet remains the vault-level proxy for skill quality.
+See [[evals-for-taste]] for the pattern, [[llm-as-judge]] for the grader architecture,
+[[skill-evals-playbook]] for the runnable method.
+
+**Remaining unaudited vault skills:** `token-context-management`, `claude-chat-prompt`,
+`claude-cowork-prompt`, `claude-code-prompt`, `networking-prep`, `vault-improve`. See dedicated
+pages for the first four when ready.
 
 Related: [[skill-authoring-playbook]] · [[skill-audit-worked-example]] · [[skill-trigger-tuning]] ·
 [[evals-for-taste]] · [[vault-autoresearch]] · [[Claude Mastery]].
