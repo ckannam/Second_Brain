@@ -32,6 +32,53 @@ Companion to [[athletic-training-portal]] and [[atp-competitive-analysis]].
 
 ---
 
+### 🔁 DSIP + AFWERX monitoring note — 2026-12-20
+
+Scan run per the `@cloud` monitoring task (the Nov 4 and Dec 3 first-Wednesday checks were
+missed — the Nov 8 and Dec 13 Sunday runs didn't complete, so this is the first check since
+Oct 11). Web-verified via secondary indexers; **DSIP + AFWERX sites remain inaccessible to
+automated fetch through the session proxy** (`dodsbirsttr.mil`, `afwerx.com` not resolvable),
+so every topic-level claim must be re-confirmed directly before any contact-author deadline.
+
+**FY27 Release 2 is the live window now.** Under the reauthorized monthly cadence, Release 2
+pre-released **Nov 4, 2026**, opened for proposals **Dec 2, 2026**, and **closes Jan 6, 2027,
+12:00 PM ET**. Scope: **~83 topics (≈60 SBIR + 23 STTR)** across seven components (one source
+says 82; the DSIP portal shows ~87 — counts disagree, confirm on DSIP). Navy slice: ~20
+Conventional SBIR Phase I, 4 Direct-to-Phase-II, 15 STTR. Award ceilings: Phase I $150K–$315K;
+D2P2 $1.75M–$3M. Navy written-question window closed **Dec 16, 2026**; TPOC contact allowed
+through the pre-release period (ended when proposals opened Dec 2).
+
+**Human-performance topics in FY27 R2: NONE confirmed for ATP.** No musculoskeletal/injury,
+aircrew-readiness, sports-medicine, or physiological-wearable topic surfaced in the Release 2
+list. Closest adjacent items are a "Human Universal Remote" topic seeking **sEMG sensors as a
+UI** (human-machine interface, not physiological/injury monitoring) and the Army's standing
+wearable-physiological-monitoring topic (broad human-performance framing, but **not** tied to
+the Release 2 list in the sources). Verify directly on the DSIP Topics app ("human performance",
+"musculoskeletal", "aircrew") before concluding no fit.
+
+**AFWERX Focused Open Topic:** no human-performance FOT confirmed pre-releasing in Dec 2026
+(secondary sources only, mostly historical — could not confirm the current AFWERX schedule
+through the proxy). Still ATP's standing watch item; re-check afwerx.com/sbir directly.
+
+**ARM27BX01-DP001 — dangling Oct-11 flag now RESOLVED (NOT an ATP fit).** The Army topic flagged
+Oct 11 as "possibly a distinct Army FY27 topic, Oct 23 white-paper deadline" is confirmed as
+**FY27 Release 1** topic *"G-TEAD USAREUR-AF ACE 27-02: Spectrum Enabled Warfare Powered by
+xTech"* — **electromagnetic-spectrum operations, not human performance.** Its xTech white paper
+was due Oct 23, 2026 (passed; finalist proposals reportedly due May 7, 2027). It is unrelated to
+ATP and is **not** a second xTech|Search 10 track. This clears the Oct-11 "verify before Oct 23"
+item — no action, no fit.
+
+**SOCOM rolling BAA (FY23–FY28, biomedical + human performance):** no change found — still the
+standing year-round vehicle and ATP's most direct mission fit outside the monthly DSIP cycle
+(discovery@socom.mil; Engage SOF / Vulcan or CRADA). Confirmed unchanged as of this scan.
+
+**Net for ATP this cycle:** no new SBIR topic to chase in FY27 R2. The standing plays are
+unchanged — the **SOCOM rolling BAA** and the **711 HPW CHEERS rolling white-paper window**
+(open to Sep 30, 2027) remain the always-available artifacts; the next monthly pre-release
+(FY27 Release 3, ~first Wednesday of January 2027) is the next scan point.
+
+---
+
 ### 🔁 DSIP + AFWERX monitoring note — 2026-10-11
 
 Weekly scan run per the `@cloud` monitoring task. Key findings (web-verified, secondary sources):
