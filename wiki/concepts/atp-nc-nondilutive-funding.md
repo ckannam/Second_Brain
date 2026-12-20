@@ -164,7 +164,7 @@ controls, validation dataset summary) · **Cole** = research, compliance checks,
 | **By Nov 15** | **File the One NC Incentive claim** (CyberGrants): receipt notice, invoices, payroll, SOS cert, COI policy | Jaylen |
 | Nov | Join **NC-COMP** + **DEFTECH**; book **SBTDC** | Cole |
 | Nov–Dec | Ask **Duke I&E / CFCI** re Follow-on, Seed Stage, Showcase | Jaylen |
-| Dec 14 | Read the **One NC Matching** FY2027 solicitation on release | Cole |
+| Dec 14 | Read the **One NC Matching** FY2027 solicitation on release — ⚠️ *release date unverified, see note below* | Cole |
 | Jan 2027 | NC IDEA info session; draft **MICRO**; submit **NSF Project Pitch** | Jaylen / Kyle |
 | Jan 5 / 18–29 | xTech semifinalists announced; virtual pitch | Jaylen / Kyle |
 | Late Feb | Submit **NC IDEA MICRO** | Jaylen |
@@ -173,6 +173,8 @@ controls, validation dataset summary) · **Cole** = research, compliance checks,
 | On any award | **One NC Matching** application (before Jun 30, 2027) | Jaylen |
 
 ---
+
+> **⚠️ FY2027 solicitation check — 2026-12-20 (cloud run, not completed).** Web search could not retrieve the FY2027 Matching solicitation itself (commerce.nc.gov is not reachable from the cloud session). What *was* found: an NC Commerce press release dated **Sep 3, 2026** says the FY2027 Incentive and Matching solicitations "will be available **mid-September**" on the One NC program site — which **conflicts with the Dec 14 release date** carried above (that date may have come from a different/older source). A trade-press item says applications run through **Jun 30, 2027** or until funds run out, and one secondary site reports **~$2.13M** available for FY2027 (vs. the ~$1.92M noted above). The 50%-up-to-$75K figure is confirmed only for FY2026; **FY2027 tier rules and caps are unverified.** → Cole should read the posted FY2027 solicitation directly (One NC Small Business Program page, commerce.nc.gov) and reconcile the pool, cap, and Tier-3 rules before the Matching row in §1 is relied on. Sources: [Commerce press release, Sep 3 2026](https://www.commerce.nc.gov/news/press-releases/2026/09/03/state-awards-grants-46-small-businesses-accelerate-technology-commercialization), [FY2026 matching solicitation](https://www.commerce.nc.gov/html/oncsbp-matching-solicitation-fy2026-final).
 
 ## 8. Open questions (decide eligibility — need Jaylen)
 

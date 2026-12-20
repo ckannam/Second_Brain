@@ -48,6 +48,19 @@ Weekly scan run per the `@cloud` monitoring task. Key findings (web-verified, se
 
 **Competitor alert:** Dynamic Athletic Research Institute (DARI) appeared in a 2021 Air Force Special Warfare markerless-capture study; Southwest Research Institute received DoD funding for markerless biomechanics AI in 2026. ATP should cite the 2021 AFSPECWAR validation study (PMID 34734097) as scientific precedent in its white papers.
 
+
+### 🔁 DSIP + AFWERX monitoring note — 2026-12-20
+
+Weekly-run check (overdue since the first-Wednesday Dec 3 window). **Secondary sources only** — DSIP and most aggregator hosts are not reachable from the cloud session, so everything below needs direct verification on the DoW SBIR/STTR portal / [AFWERX specific-topic page](https://afwerx.com/divisions/sbir-sttr/specific-topic/) before ATP acts.
+
+- **FY27 Release 1** closed Nov 25, 2026 (as noted Oct 11) — no action.
+- **FY27 Release 2:** reported as pre-released ~Nov 3–4, 2026 (not December), opened for submission **Dec 2, 2026, 8:00 AM ET**, proposals due **Jan 6, 2027, 12:00 PM ET** (AFWERX lists the Air Force 27.BZ R2 close as **Jan 5, 2027** — dates conflict, check the portal). Reported size: **83 topics** (60 SBIR / 23 STTR), 33 Direct-to-Phase-II-only, across seven components ([BW&CO Release 2 tracker](https://www.bwcoconsulting.com/programs/dow-sbir-sttr-release-2), [Granted AI summary](https://grantedai.com/blog/dow-sbir-sttr-fy27-release-2-83-topics-january-2027)).
+- **FY27 Release 3:** reported pre-released Dec 2 with **47 topics** (39 SBIR / 8 STTR), proposals due **Feb 3, 2027** ([BW&CO Release 3 tracker](https://www.bwcoconsulting.com/programs/dow-sbir-sttr-release-3)).
+- **Human-performance / 711 HPW topics: NOT CONFIRMED either way.** No topic titles were retrievable for R2 or R3. One adjacent lead surfaced — HigherGov lists *"Adaptive VR simulation utilizing physiological str[ess]"* (DAF27BX03-DV001), a human-performance/physiological-monitoring topic — but its release is unconfirmed and it is Direct-to-Phase-II (ATP has no Phase I award yet, so it would not qualify as written). Treat as a lead to verify, not a fit.
+- **AFWERX Focused Open Topic:** no human-performance FOT found.
+- **Timing implication:** the Release 2 window closes Jan 5–6, so any ATP topic fit would need a topic-author contact + draft starting **now** (one aggregator suggests a Dec 22 draft target) — a go/no-go for Cole/Jaylen, not a cloud action. Release 3 (Feb 3) is the more realistic runway if a topic matches.
+- **Remaining:** next monthly check = first Wednesday of Jan 2027 (**Jan 6**); also re-check SOCOM standing-BAA status.
+
 ---
 
 ---
