@@ -202,7 +202,9 @@ file an Army SBIR/STTR Phase I (≤$300K) Mar 4–Apr 30, 2027.
 - **SOCOM rolling BAA for biomedical + human performance** — the standing FY23–FY28 BAA accepts
   rolling submissions year-round. Confirmed as a standing open vehicle (web-verified 2026-10-11).
   This is potentially ATP's most direct mission fit among all identified vehicles. Contact/submit:
-  discovery@socom.mil; Engage SOF (Vulcan) capability submission or CRADA pathway.
+  discovery@socom.mil; Engage SOF (Vulcan) capability submission or CRADA pathway. **→ Full hub:
+  [[socom-potff-human-performance]]** (the HWS-Division BAA mechanics, the Jan-2026 POTFF
+  "proactive human performance" reboot + HPDMS, POTFF III prime-teaming route).
 - **SOCOM Engage SOF (Vulcan)** — open, continuous capability submissions; **SOCOM CRADA** — any time;
   **SOCOM S&T BAA** valid to Dec 31, 2030.
 - **Paused/empty:** SOFWERX **Tech Tuesday** (new submissions paused since Sep 18, no reopen date — fill
@@ -266,8 +268,10 @@ file an Army SBIR/STTR Phase I (≤$300K) Mar 4–Apr 30, 2027.
 - **711th Human Performance Wing** — the highest-fit DoD customer for ATP (wearables/human-performance
   portfolio + aerospace medicine). **Goal: come away with a named government end user** — that person is
   the key to any future TACFI/STRATFI or Phase III.
-- **SOCOM / POTFF** — Preservation of the Force & Family's **physical domain = Sports Medicine, Strength
-  & Conditioning, Performance Nutrition.** This is the closest thing in DoD to ATP's actual model. POTFF
+- **SOCOM / POTFF** ([[socom-potff-human-performance|full hub]]) — Preservation of the Force & Family's
+  **physical domain = Sports Medicine, Strength & Conditioning, Performance Nutrition.** This is the
+  closest thing in DoD to ATP's actual model, and POTFF's **Jan-2026 reboot toward *proactive* human
+  performance + a Human Performance Data Management System** moves it even closer. POTFF
   mostly *buys services through primes* (POTFF II = KBR Wyle; POTFF III follow-on reported ~$1.5B,
   ~Dec 2026 award — **unverified**), so ATP's play is **teaming/subcontracting with the winning prime +
   an Engage SOF capability submission on Vulcan + possibly a CRADA** (discovery@socom.mil) for SOF data/

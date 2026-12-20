@@ -160,7 +160,9 @@ These extend [[atp-federal-funding-landscape]]; recorded here where the memo int
 - **NC-COMP (RTI-led)** — 80+ org consortium ("prevent injury, speed recovery" for the military);
   **Duke + First Flight Venture Center are founding members.** Not a grant — a **teaming route** into
   DoD human-performance prototypes (e.g. MTEC Warfighter Brain Health). **Fit: high — ask to join as
-  an industry member.** Ties to the MTEC/CDMRP items in [[atp-federal-funding-landscape]].
+  an industry member.** Ties to the MTEC/CDMRP items in [[atp-federal-funding-landscape]] and is the
+  **local on-ramp** to the same SOCOM/POTFF human-performance world — see
+  [[socom-potff-human-performance]].
 - **NC DEFTECH (NC Military Business Center)** — free state help with DoD SBIR/STTR/OTA; at
   Fayetteville Tech near Fort Bragg. Use to prep xTech and find Fort Bragg human-performance
   contacts. **Fit: high, no deadline.**
