@@ -1,4 +1,4 @@
-# AutoResearch nightly queue — 2026-12-13 (Sunday weekly run)
+# AutoResearch nightly queue — 2026-12-20 (Sunday weekly run)
 
 Regenerated each run from `tasks/index.md` Open items (this file is an output, never an input).
 Cadence gate: `TZ=America/New_York date +%u` → `7` (Sunday) → full loop runs.
@@ -9,53 +9,64 @@ Cadence gate: `TZ=America/New_York date +%u` → `7` (Sunday) → full loop runs
 - Pre-existing objective defect set: **empty**. Soft signals only (dangling wikilinks to
   `@local`/`@human` CRM/profile pages + stub pages — unscored, not cloud-fixable).
 
-**Note on 2026-11-08 run:** That Sunday run completed Phase 0 + Phase 1 (no-op) but did not
-create the night branch or PR — it appears to have ended after Phase 1. The build items
-selected then (DSIP monitoring + concert-digest audit) are still open and are re-selected
-tonight.
+**Carry-over note.** The 2026-12-13 Sunday run regenerated the queue and selected two build
+items (DSIP monitoring + concert-digest audit) but — like the 2026-11-08 run — appears to have
+ended after Phase 0/1 without creating a night branch or opening a PR. Both items are still open
+and are re-selected tonight. Tonight's run forks the night branch and carries all build work to
+one morning PR.
+
+**Concurrent-firing note (reconciled during Phase 5).** A second firing of this same nightly
+task ran in parallel tonight (a Sonnet session) and pushed one squashed commit to this same night
+branch: a lighter version covering the DSIP monitoring note + the One NC release-date conflict,
+but it **skipped** the concert-digest audit and produced no MODE B page. On push rejection this
+run **merged** that commit (no force-push, no rebase) and reconciled the overlap in favor of this
+run's fuller, phase-structured work — folding in the two unique facts the other firing found
+(the **FY27 Release 3** specifics and the **DAF27BX03-DV001** physiological-monitoring lead) and
+keeping its new `@human` "verify DSIP R2/R3 topic lists" follow-up task. The duplicate monitoring
+notes / progress lines it introduced were de-duplicated. One PR carries the combined result.
 
 ## Phase 1 fast-track heals (→ main, auto-merged)
 
 **None.** HEALTH_DEBT is already 0 on `main`; no structural heal to fast-track tonight.
 
-## Phase 2 build — Selected (@cloud, 2 items)
+## Phase 2 build — Selected (@cloud, 3 items)
 
-1. **🔁 @cloud DSIP + AFWERX Dec 2026 monitoring check** — The first Wednesday of December
-   2026 was Dec 3; the Nov 8 run was skipped/incomplete; this check is overdue. The Oct 11
-   note confirmed FY27 R1 runs Oct 28 – Nov 25, 2026 and has now closed. Scan for FY27
-   Release 2 (expected Dec 2026 pre-release), new AFWERX Focused Open Topics (human
-   performance), and SOCOM OSBP BAA updates via web search.
-   **Deliverable:** add a dated Dec 2026 monitoring note to `wiki/concepts/atp-federal-funding-landscape.md`.
-   Progress note on task.
+1. **🔁 @cloud DSIP + AFWERX Dec 2026 monitoring check** — last note was 2026-10-11; the Nov 4 +
+   Dec 3 first-Wednesday windows went uncovered. Scan FY27 Release 2/3, AFWERX FOTs, SOCOM BAA,
+   and the dangling ARM27BX01-DP001 topic.
+   **Deliverable:** dated Dec 2026 monitoring note in `wiki/concepts/atp-federal-funding-landscape.md`.
 
-2. **@cloud Skill audit — `concert-digest` SKILL.md** (Improve + general skills ongoing series).
-   `concert-digest` (51 lines) is unaudited; no dedicated audit page exists. Apply the
-   [[skill-authoring-playbook]] 6-section checklist; apply any structural no-behavior-change
-   fixes; create `wiki/concepts/skill-audit-concert-digest.md`; update `skill-audits-2026.md`
-   running scoreboard.
-   **Deliverable:** dedicated audit wiki page, structural fixes if any, indexed, reciprocally
-   linked. Progress note on task.
+2. **🔁 @cloud Read the One NC Matching FY2027 solicitation** — the Dec 13 queue skipped it as
+   "one day away"; it released earlier than assumed (open since ~mid-Sept 2026). Public read +
+   summary — cloud-safe (filing stays `@human`).
+   **Deliverable:** dated read-note in `wiki/concepts/atp-nc-nondilutive-funding.md`.
 
-## Phase 4 MODE B (planned)
+3. **@cloud Skill audit — `concert-digest` SKILL.md** (Improve + general skills ongoing series).
+   Last unaudited skill of its generation; apply the [[skill-authoring-playbook]] 6-section
+   checklist + any structural fixes; create the audit page + scoreboard row.
+   **Deliverable:** `wiki/concepts/skill-audit-concert-digest.md`, fixes, indexed, linked.
 
-One generative enrichment proposal: either a new concept page filling a high-value dangling
-link, or a source-seeking proposal, chosen after Phase 2 output.
+## Phase 4 MODE B (planned → built)
+
+One generative enrichment proposal, chosen after Phase 2: **[[socom-potff-human-performance]]** —
+a new concept page consolidating ATP's single most-direct DoD vehicle (SOCOM POTFF), scattered
+until now across the federal landscape page, enriched with the Jan-2026 POTFF "proactive human
+performance" reboot + HPDMS, the HWS-Division BAA mechanics, and the POTFF III prime-teaming route.
 
 ## Considered but skipped this run (with reason)
 
-- **Train skills — Skill Creator A/B eval run** (@cloud): interactive eval run needs Cole.
-- **Prompt max — eval-test 3 prompt-architect skills** (@cloud): interactive baseline needed.
-- **Skill max — Skill Creator A/B eval run** (@cloud): same interactive-eval blocker.
-- **Build the source-seeking (MODE B) rung** (@cloud): wiring into `program.md` is Cole's call.
-- **🔁 @cloud Read One NC Matching FY2027 solicitation** (@cloud): releases Dec 14, 2026 —
-  not yet available (one day away).
+- **Train skills / Prompt max / Skill max — Skill Creator A/B eval runs** (@cloud): each needs an
+  interactive eval run with Cole; the cloud-doable audit increment of "Improve + general skills" is
+  selected above (item 3).
+- **Build the source-seeking (MODE B) rung** (@cloud): wiring into `program.md` is a loop-brain
+  edit — Cole's call (`@human`); design already proposed, awaiting his review.
 - **Tune HEALTH_DEBT weights / add metrics** (@cloud): would touch frozen `score.py`. HEALTH_DEBT
   = 0 tonight — no urgency.
-- **Try autoresearch loop hands-on** (@cloud): requires external GPU + spending. Ineligible.
+- **Try autoresearch loop hands-on** (@cloud): requires an external GPU + spending. Ineligible.
 
 ## Not eligible this run (for reference — @local or @human)
 
-All `@local` and `@human` items (xTech white paper, One NC claim, Fulbright deadlines,
-Neuro pipeline, CRM enrichment, finance decisions, Uship, Claude Corps application steps,
-password holder, IG/YouTube exports, outreach follow-ups, SOFWERX join, etc.) are ineligible
-for the cloud lane.
+All `@local` and `@human` items (xTech white paper, One NC *claim/filing*, SOFWERX seat, Fulbright
+deadlines, Neuro pipeline, CRM enrichment, finance decisions, Uship, Claude Corps application
+steps, password holder, IG/YouTube exports, outreach follow-ups, etc.) are ineligible for the
+cloud lane.

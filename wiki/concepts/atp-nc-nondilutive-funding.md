@@ -47,7 +47,7 @@ These are the highest-certainty items because they ride ATP's existing federal w
 | Program | Amount | Trigger | Key conditions | Status for ATP |
 |---|---|---|---|---|
 | **One NC Small Business Incentive** | 50% Tier 3, cap **$12K** | A **submitted** federal SBIR/STTR proposal received in the FY2027 window (**Jul 1 2026 – Jun 30 2027**) | SOS registration (see §0); written **COI policy**; **≥51% of work in NC**; no overdue taxes; **one award/company/solicitation period** | **Likely eligible** — Navy **NV068** received **Sep 23, 2026** is inside the window; Durham Tier 3 ✅ |
-| **One NC Matching Funds** | 50% up to **$75K** | An **executed** federal Phase I **award** | Needs the signed Phase I contract; ~**$1.92M** pool; FY2027 solicitation **releases Dec 14, 2026**; Tier-3 firms must not have >3 prior Match awards (ATP has 0 ✅) | **Downstream** — only after ATP *wins* a Phase I (Navy, or an xTech-finalist Army Phase I) |
+| **One NC Matching Funds** | 50% up to **$75K** | An **executed** federal Phase I **award** | Needs the signed Phase I contract; ~**$1.92M** pool; FY2027 solicitation **open since ~mid-Sept 2026** (⚠️ *corrected 2026-12-20 — the earlier "releases Dec 14, 2026" followed the FY2026 Dec-15 pattern; FY2027 released earlier; see the read-note below*); apps accepted through **Jun 30, 2027** or until funds exhausted; Tier-3 firms must not have >3 prior Match awards (ATP has 0 ✅) | **Downstream** — only after ATP *wins* a Phase I (Navy, or an xTech-finalist Army Phase I) |
 
 **The one-award-per-solicitation-period trap.** The Incentive allows one claim per company per
 solicitation period. The **Navy claim likely uses ATP's FY2027 slot**, so a second claim on an
@@ -58,6 +58,45 @@ the limit before filing a second Incentive claim.
 **💵 Drive-verified base for the match math:** ATP's Navy Phase I ceiling is **$315,000** (Base+Option;
 ATP proposed **$314,168** per `ATP_Navy_SBIR_Vol3_Cost_Volume.xlsx`). If the Navy award lands at
 Phase I, a 50%-up-to-$75K One NC Match is well within reach. See [[atp-nondilutive-funding-plan-2026-11]].
+
+### 🔁 One NC Matching — FY2027 solicitation read, 2026-12-20
+
+Run per the `@cloud` "read the One NC Matching FY2027 solicitation" task. **Correction to the plan's
+timing assumption:** the FY2027 Matching solicitation did **not** wait for a Dec 14, 2026 release —
+that date was extrapolated from the FY2026 cycle (whose solicitation posted **Dec 15, 2025**). NC
+Commerce announced the **FY2027** Incentive + Matching solicitations would be available
+**mid-September 2026**, and the state had already **awarded FY2026 Matching grants to 46 businesses
+(announced Sep 3, 2026)**. So the FY2027 window is **already open now**, not pending. Apps are
+accepted through **June 30, 2027, or until the FY2026–2027 funds are exhausted** (not a fixed
+rolling queue — a hard close that can come early if the pool empties).
+
+**Terms (web-verified via secondary sources; primary PDF not fetchable — see caveat):**
+- **Match = 50%** of the federal SBIR/STTR Phase I award, **cap $75,000**. (One stale aggregator
+  shows "$60,000" — treat as outdated/incorrect against the $75K figure the state's own FY2026
+  materials and multiple FY2027 summaries carry; confirm on the official PDF.)
+- **Helene-impacted counties:** up to an **additional $25,000** (FY2026 term; confirm it carried to
+  FY2027 — Durham is not Helene-designated, so not applicable to ATP regardless).
+- **FY2027 pool:** ~**$2.13M** total technology funds, of which ~**$1.92M** is the Matching pool.
+- **Eligibility gate = an *executed* federal Phase I award** (signed contract). The Incentive, by
+  contrast, pays against a *submitted* proposal — that's the separate near-term lane (§0).
+
+**What this means for ATP:** **no change to ATP's position** — ATP's Navy **NV068** SBIR is still
+**pending/pre-award**, so ATP **cannot yet apply for the Match** (which requires the signed Phase I
+contract). The Match stays **downstream**: actionable only once/if the Navy Phase I executes, and the
+application must land **before June 30, 2027**. If the award slips past that date, ATP would wait for
+the next (FY2028) solicitation cycle. The near-term NC money remains the **Incentive** claim on the
+submitted proposal (§0), which is the already-open `@human` action — this read does not unblock a new
+cloud step.
+
+> ⚠️ **Source caveat:** `commerce.nc.gov` (the official solicitation PDF at
+> `/oncsbp-matching-solicitation-fy-2027`) and the `bwcoconsulting.com` summaries are **not reachable
+> through this session's network proxy** — they must be allowed in the session's network settings to
+> read the primary text. All figures above are from web-search snippets of NC Commerce press releases
+> + FY2026 solicitation language + consultant summaries. **Cole/Jaylen should open the official FY2027
+> Matching solicitation PDF to confirm the cap, the Helene bonus, and the exact close mechanics before
+> relying on them. Traceable sources: [NC Commerce press release, Sep 3 2026](https://www.commerce.nc.gov/news/press-releases/2026/09/03/state-awards-grants-46-small-businesses-accelerate-technology-commercialization)
+> (announces the FY2027 solicitations + the FY2026 awards) and the [FY2026 Matching solicitation](https://www.commerce.nc.gov/html/oncsbp-matching-solicitation-fy2026-final)
+> (the prior-cycle terms the FY2027 figures are inferred from).**
 
 ---
 
@@ -123,7 +162,9 @@ These extend [[atp-federal-funding-landscape]]; recorded here where the memo int
 - **NC-COMP (RTI-led)** — 80+ org consortium ("prevent injury, speed recovery" for the military);
   **Duke + First Flight Venture Center are founding members.** Not a grant — a **teaming route** into
   DoD human-performance prototypes (e.g. MTEC Warfighter Brain Health). **Fit: high — ask to join as
-  an industry member.** Ties to the MTEC/CDMRP items in [[atp-federal-funding-landscape]].
+  an industry member.** Ties to the MTEC/CDMRP items in [[atp-federal-funding-landscape]] and is the
+  **local on-ramp** to the same SOCOM/POTFF human-performance world — see
+  [[socom-potff-human-performance]].
 - **NC DEFTECH (NC Military Business Center)** — free state help with DoD SBIR/STTR/OTA; at
   Fayetteville Tech near Fort Bragg. Use to prep xTech and find Fort Bragg human-performance
   contacts. **Fit: high, no deadline.**
@@ -164,7 +205,7 @@ controls, validation dataset summary) · **Cole** = research, compliance checks,
 | **By Nov 15** | **File the One NC Incentive claim** (CyberGrants): receipt notice, invoices, payroll, SOS cert, COI policy | Jaylen |
 | Nov | Join **NC-COMP** + **DEFTECH**; book **SBTDC** | Cole |
 | Nov–Dec | Ask **Duke I&E / CFCI** re Follow-on, Seed Stage, Showcase | Jaylen |
-| Dec 14 | Read the **One NC Matching** FY2027 solicitation on release | Cole |
+| ~~Dec 14~~ → done 2026-12-20 | Read the **One NC Matching** FY2027 solicitation — ✅ *already open since ~mid-Sept 2026* (see the read-note in §1); Match stays downstream of an executed Phase I | Cole |
 | Jan 2027 | NC IDEA info session; draft **MICRO**; submit **NSF Project Pitch** | Jaylen / Kyle |
 | Jan 5 / 18–29 | xTech semifinalists announced; virtual pitch | Jaylen / Kyle |
 | Late Feb | Submit **NC IDEA MICRO** | Jaylen |

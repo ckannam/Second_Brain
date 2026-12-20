@@ -32,6 +32,62 @@ Companion to [[athletic-training-portal]] and [[atp-competitive-analysis]].
 
 ---
 
+### 🔁 DSIP + AFWERX monitoring note — 2026-12-20
+
+Scan run per the `@cloud` monitoring task (the Nov 4 and Dec 3 first-Wednesday checks were
+missed — the Nov 8 and Dec 13 Sunday runs didn't complete, so this is the first check since
+Oct 11). Web-verified via secondary indexers; **DSIP + AFWERX sites remain inaccessible to
+automated fetch through the session proxy** (`dodsbirsttr.mil`, `afwerx.com` not resolvable),
+so every topic-level claim must be re-confirmed directly before any contact-author deadline.
+
+**FY27 Release 2 is the live window now.** Under the reauthorized monthly cadence, Release 2
+pre-released **Nov 4, 2026**, opened for proposals **Dec 2, 2026**, and **closes Jan 6, 2027,
+12:00 PM ET**. Scope: **~83 topics (≈60 SBIR + 23 STTR)** across seven components (one source
+says 82; the DSIP portal shows ~87 — counts disagree, confirm on DSIP). Navy slice: ~20
+Conventional SBIR Phase I, 4 Direct-to-Phase-II, 15 STTR. Award ceilings: Phase I $150K–$315K;
+D2P2 $1.75M–$3M. Navy written-question window closed **Dec 16, 2026**; TPOC contact allowed
+through the pre-release period (ended when proposals opened Dec 2).
+
+**Human-performance topics in FY27 R2: NONE confirmed for ATP.** No musculoskeletal/injury,
+aircrew-readiness, sports-medicine, or physiological-wearable topic surfaced in the Release 2
+list. Closest adjacent items are a "Human Universal Remote" topic seeking **sEMG sensors as a
+UI** (human-machine interface, not physiological/injury monitoring) and the Army's standing
+wearable-physiological-monitoring topic (broad human-performance framing, but **not** tied to
+the Release 2 list in the sources). Verify directly on the DSIP Topics app ("human performance",
+"musculoskeletal", "aircrew") before concluding no fit. **One lead to verify (not a fit as written):**
+a parallel scan surfaced *"Adaptive VR simulation utilizing physiological stress"* (**DAF27BX03-DV001**,
+via HigherGov) — a human-performance/physiological-monitoring topic, but **Direct-to-Phase-II**, so
+ATP (no Phase I award) would not qualify as written; release/cadence unconfirmed. Treat as a watch item.
+
+**AFWERX Focused Open Topic:** no human-performance FOT confirmed pre-releasing in Dec 2026
+(secondary sources only, mostly historical — could not confirm the current AFWERX schedule
+through the proxy). Still ATP's standing watch item; re-check afwerx.com/sbir directly.
+
+**ARM27BX01-DP001 — dangling Oct-11 flag now RESOLVED (NOT an ATP fit).** The Army topic flagged
+Oct 11 as "possibly a distinct Army FY27 topic, Oct 23 white-paper deadline" is confirmed as
+**FY27 Release 1** topic *"G-TEAD USAREUR-AF ACE 27-02: Spectrum Enabled Warfare Powered by
+xTech"* — **electromagnetic-spectrum operations, not human performance.** Its xTech white paper
+was due Oct 23, 2026 (passed; finalist proposals reportedly due May 7, 2027). It is unrelated to
+ATP and is **not** a second xTech|Search 10 track. This clears the Oct-11 "verify before Oct 23"
+item — no action, no fit.
+
+**SOCOM rolling BAA (FY23–FY28, biomedical + human performance):** no change found — still the
+standing year-round vehicle and ATP's most direct mission fit outside the monthly DSIP cycle
+(discovery@socom.mil; Engage SOF / Vulcan or CRADA). Confirmed unchanged as of this scan.
+
+**FY27 Release 3 already visible.** Under the monthly cadence, R3 is reported pre-released ~Dec 2,
+2026 with **~47 topics (39 SBIR / 8 STTR)**, proposals due **~Feb 3, 2027** (secondary trackers;
+dates conflict with the R2 window and need DSIP confirmation). R3 (Feb) is the more realistic runway
+than the closing R2 window if any topic matches — scan it for a human-performance/711 HPW fit.
+
+**Net for ATP this cycle:** no confirmed new SBIR topic to chase in FY27 R2 (the DAF27BX03-DV001
+VR/physiological lead is D2P2, so ineligible as written). The standing plays are unchanged — the
+**SOCOM rolling BAA** ([[socom-potff-human-performance]]) and the **711 HPW CHEERS rolling
+white-paper window** (open to Sep 30, 2027) remain the always-available artifacts. Next scan points:
+the FY27 R3 topic list (above) and the first-Wednesday-of-January pre-release (~Jan 6, 2027).
+
+---
+
 ### 🔁 DSIP + AFWERX monitoring note — 2026-10-11
 
 Weekly scan run per the `@cloud` monitoring task. Key findings (web-verified, secondary sources):
@@ -48,7 +104,6 @@ Weekly scan run per the `@cloud` monitoring task. Key findings (web-verified, se
 
 **Competitor alert:** Dynamic Athletic Research Institute (DARI) appeared in a 2021 Air Force Special Warfare markerless-capture study; Southwest Research Institute received DoD funding for markerless biomechanics AI in 2026. ATP should cite the 2021 AFSPECWAR validation study (PMID 34734097) as scientific precedent in its white papers.
 
----
 
 ---
 
@@ -155,7 +210,9 @@ file an Army SBIR/STTR Phase I (≤$300K) Mar 4–Apr 30, 2027.
 - **SOCOM rolling BAA for biomedical + human performance** — the standing FY23–FY28 BAA accepts
   rolling submissions year-round. Confirmed as a standing open vehicle (web-verified 2026-10-11).
   This is potentially ATP's most direct mission fit among all identified vehicles. Contact/submit:
-  discovery@socom.mil; Engage SOF (Vulcan) capability submission or CRADA pathway.
+  discovery@socom.mil; Engage SOF (Vulcan) capability submission or CRADA pathway. **→ Full hub:
+  [[socom-potff-human-performance]]** (the HWS-Division BAA mechanics, the Jan-2026 POTFF
+  "proactive human performance" reboot + HPDMS, POTFF III prime-teaming route).
 - **SOCOM Engage SOF (Vulcan)** — open, continuous capability submissions; **SOCOM CRADA** — any time;
   **SOCOM S&T BAA** valid to Dec 31, 2030.
 - **Paused/empty:** SOFWERX **Tech Tuesday** (new submissions paused since Sep 18, no reopen date — fill
@@ -219,8 +276,10 @@ file an Army SBIR/STTR Phase I (≤$300K) Mar 4–Apr 30, 2027.
 - **711th Human Performance Wing** — the highest-fit DoD customer for ATP (wearables/human-performance
   portfolio + aerospace medicine). **Goal: come away with a named government end user** — that person is
   the key to any future TACFI/STRATFI or Phase III.
-- **SOCOM / POTFF** — Preservation of the Force & Family's **physical domain = Sports Medicine, Strength
-  & Conditioning, Performance Nutrition.** This is the closest thing in DoD to ATP's actual model. POTFF
+- **SOCOM / POTFF** ([[socom-potff-human-performance|full hub]]) — Preservation of the Force & Family's
+  **physical domain = Sports Medicine, Strength & Conditioning, Performance Nutrition.** This is the
+  closest thing in DoD to ATP's actual model, and POTFF's **Jan-2026 reboot toward *proactive* human
+  performance + a Human Performance Data Management System** moves it even closer. POTFF
   mostly *buys services through primes* (POTFF II = KBR Wyle; POTFF III follow-on reported ~$1.5B,
   ~Dec 2026 award — **unverified**), so ATP's play is **teaming/subcontracting with the winning prime +
   an Engage SOF capability submission on Vulcan + possibly a CRADA** (discovery@socom.mil) for SOF data/
