@@ -15,42 +15,43 @@ ended after Phase 0/1 without creating a night branch or opening a PR. Both item
 and are re-selected tonight. Tonight's run forks the night branch and carries all build work to
 one morning PR.
 
+**Concurrent-firing note (reconciled during Phase 5).** A second firing of this same nightly
+task ran in parallel tonight (a Sonnet session) and pushed one squashed commit to this same night
+branch: a lighter version covering the DSIP monitoring note + the One NC release-date conflict,
+but it **skipped** the concert-digest audit and produced no MODE B page. On push rejection this
+run **merged** that commit (no force-push, no rebase) and reconciled the overlap in favor of this
+run's fuller, phase-structured work — folding in the two unique facts the other firing found
+(the **FY27 Release 3** specifics and the **DAF27BX03-DV001** physiological-monitoring lead) and
+keeping its new `@human` "verify DSIP R2/R3 topic lists" follow-up task. The duplicate monitoring
+notes / progress lines it introduced were de-duplicated. One PR carries the combined result.
+
 ## Phase 1 fast-track heals (→ main, auto-merged)
 
 **None.** HEALTH_DEBT is already 0 on `main`; no structural heal to fast-track tonight.
 
 ## Phase 2 build — Selected (@cloud, 3 items)
 
-1. **🔁 @cloud DSIP + AFWERX Dec 2026 monitoring check** — The last monitoring note is dated
-   2026-10-11 (FY27 Release 1). The first Wednesday of November (Nov 4) and of December (Dec 3)
-   both passed uncovered because the Nov 8 and Dec 13 runs didn't complete. FY27 Release 1 closed
-   Nov 25, 2026. Scan via web search for: FY27 Release 2 (first-Wednesday-of-December pre-release),
-   any newly-opened AFWERX Focused Open Topic touching human performance, SOCOM OSBP BAA updates,
-   and the unresolved ARM27BX01-DP001 topic flagged on Oct 11.
-   **Deliverable:** add a dated Dec 2026 monitoring note to
-   `wiki/concepts/atp-federal-funding-landscape.md`. Progress note on the task.
+1. **🔁 @cloud DSIP + AFWERX Dec 2026 monitoring check** — last note was 2026-10-11; the Nov 4 +
+   Dec 3 first-Wednesday windows went uncovered. Scan FY27 Release 2/3, AFWERX FOTs, SOCOM BAA,
+   and the dangling ARM27BX01-DP001 topic.
+   **Deliverable:** dated Dec 2026 monitoring note in `wiki/concepts/atp-federal-funding-landscape.md`.
 
-2. **🔁 @cloud Read the One NC Matching FY2027 solicitation** — The Dec 13 queue skipped this as
-   "releases Dec 14, 2026 — one day away." It released **Dec 14**; today is **Dec 20**, so it is
-   now available. Public solicitation read + summary — cloud-safe (no outward action, no decision;
-   the filing itself remains `@human`). Web-verify the 50%-up-to-$75K match terms, eligibility
-   window (executed Phase I before Jun 30, 2027), and portal.
-   **Deliverable:** add a dated solicitation-read note to `wiki/concepts/atp-nc-nondilutive-funding.md`.
-   Progress note on the task.
+2. **🔁 @cloud Read the One NC Matching FY2027 solicitation** — the Dec 13 queue skipped it as
+   "one day away"; it released earlier than assumed (open since ~mid-Sept 2026). Public read +
+   summary — cloud-safe (filing stays `@human`).
+   **Deliverable:** dated read-note in `wiki/concepts/atp-nc-nondilutive-funding.md`.
 
 3. **@cloud Skill audit — `concert-digest` SKILL.md** (Improve + general skills ongoing series).
-   `concert-digest` (51 lines) is unaudited; no dedicated audit page exists. Apply the
-   [[skill-authoring-playbook]] 6-section checklist; apply any structural no-behavior-change
-   fixes; create `wiki/concepts/skill-audit-concert-digest.md`; append a row to the
-   [[skill-audits-2026]] running scoreboard.
-   **Deliverable:** dedicated audit wiki page, structural fixes if any, indexed, reciprocally
-   linked. Progress note on the task.
+   Last unaudited skill of its generation; apply the [[skill-authoring-playbook]] 6-section
+   checklist + any structural fixes; create the audit page + scoreboard row.
+   **Deliverable:** `wiki/concepts/skill-audit-concert-digest.md`, fixes, indexed, linked.
 
-## Phase 4 MODE B (planned)
+## Phase 4 MODE B (planned → built)
 
-One generative enrichment proposal: chosen after Phase 2 output — likely a new concept/entity page
-filling a high-value dangling link surfaced during the build, applying the new-page test + the
-simplicity criterion (no thin filler).
+One generative enrichment proposal, chosen after Phase 2: **[[socom-potff-human-performance]]** —
+a new concept page consolidating ATP's single most-direct DoD vehicle (SOCOM POTFF), scattered
+until now across the federal landscape page, enriched with the Jan-2026 POTFF "proactive human
+performance" reboot + HPDMS, the HWS-Division BAA mechanics, and the POTFF III prime-teaming route.
 
 ## Considered but skipped this run (with reason)
 

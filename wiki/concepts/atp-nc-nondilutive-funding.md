@@ -94,7 +94,9 @@ cloud step.
 > read the primary text. All figures above are from web-search snippets of NC Commerce press releases
 > + FY2026 solicitation language + consultant summaries. **Cole/Jaylen should open the official FY2027
 > Matching solicitation PDF to confirm the cap, the Helene bonus, and the exact close mechanics before
-> relying on them.**
+> relying on them. Traceable sources: [NC Commerce press release, Sep 3 2026](https://www.commerce.nc.gov/news/press-releases/2026/09/03/state-awards-grants-46-small-businesses-accelerate-technology-commercialization)
+> (announces the FY2027 solicitations + the FY2026 awards) and the [FY2026 Matching solicitation](https://www.commerce.nc.gov/html/oncsbp-matching-solicitation-fy2026-final)
+> (the prior-cycle terms the FY2027 figures are inferred from).**
 
 ---
 

@@ -54,7 +54,10 @@ list. Closest adjacent items are a "Human Universal Remote" topic seeking **sEMG
 UI** (human-machine interface, not physiological/injury monitoring) and the Army's standing
 wearable-physiological-monitoring topic (broad human-performance framing, but **not** tied to
 the Release 2 list in the sources). Verify directly on the DSIP Topics app ("human performance",
-"musculoskeletal", "aircrew") before concluding no fit.
+"musculoskeletal", "aircrew") before concluding no fit. **One lead to verify (not a fit as written):**
+a parallel scan surfaced *"Adaptive VR simulation utilizing physiological stress"* (**DAF27BX03-DV001**,
+via HigherGov) — a human-performance/physiological-monitoring topic, but **Direct-to-Phase-II**, so
+ATP (no Phase I award) would not qualify as written; release/cadence unconfirmed. Treat as a watch item.
 
 **AFWERX Focused Open Topic:** no human-performance FOT confirmed pre-releasing in Dec 2026
 (secondary sources only, mostly historical — could not confirm the current AFWERX schedule
@@ -72,10 +75,16 @@ item — no action, no fit.
 standing year-round vehicle and ATP's most direct mission fit outside the monthly DSIP cycle
 (discovery@socom.mil; Engage SOF / Vulcan or CRADA). Confirmed unchanged as of this scan.
 
-**Net for ATP this cycle:** no new SBIR topic to chase in FY27 R2. The standing plays are
-unchanged — the **SOCOM rolling BAA** and the **711 HPW CHEERS rolling white-paper window**
-(open to Sep 30, 2027) remain the always-available artifacts; the next monthly pre-release
-(FY27 Release 3, ~first Wednesday of January 2027) is the next scan point.
+**FY27 Release 3 already visible.** Under the monthly cadence, R3 is reported pre-released ~Dec 2,
+2026 with **~47 topics (39 SBIR / 8 STTR)**, proposals due **~Feb 3, 2027** (secondary trackers;
+dates conflict with the R2 window and need DSIP confirmation). R3 (Feb) is the more realistic runway
+than the closing R2 window if any topic matches — scan it for a human-performance/711 HPW fit.
+
+**Net for ATP this cycle:** no confirmed new SBIR topic to chase in FY27 R2 (the DAF27BX03-DV001
+VR/physiological lead is D2P2, so ineligible as written). The standing plays are unchanged — the
+**SOCOM rolling BAA** ([[socom-potff-human-performance]]) and the **711 HPW CHEERS rolling
+white-paper window** (open to Sep 30, 2027) remain the always-available artifacts. Next scan points:
+the FY27 R3 topic list (above) and the first-Wednesday-of-January pre-release (~Jan 6, 2027).
 
 ---
 
@@ -95,7 +104,6 @@ Weekly scan run per the `@cloud` monitoring task. Key findings (web-verified, se
 
 **Competitor alert:** Dynamic Athletic Research Institute (DARI) appeared in a 2021 Air Force Special Warfare markerless-capture study; Southwest Research Institute received DoD funding for markerless biomechanics AI in 2026. ATP should cite the 2021 AFSPECWAR validation study (PMID 34734097) as scientific precedent in its white papers.
 
----
 
 ---
 
