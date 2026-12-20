@@ -144,7 +144,40 @@ fixes applied or needed.
 
 ---
 
-## Summary across all audited skills (2026-09-13)
+## 2026-12-20 — `concert-digest` (51 lines)
+
+**Subject:** `.claude/skills/concert-digest/SKILL.md`, 51 lines, git-tracked. Weekly "Concerts
+near you" iMessage digest — reads `profile/concert-taste.md`, web-searches artist tours + metro
+venue calendars, ranks by taste tier and proximity, composes a text-native block, and (standalone
+mode) sends it to Cole's self-chat via `osascript`. The last unaudited skill of its generation.
+Full write-up in [[skill-audit-concert-digest]].
+
+**§1 Description: 🔧 fixed.** Opened second-person ("Use to compose…") → changed to third-person
+("Composes…"), the same structural person-form fix applied on `startup-radar`. All trigger nouns
+and phrasings unchanged. Otherwise strong (what+when, concrete nouns, two trigger phrasings).
+
+**§2 Disclosure: ✅.** 51 lines, no references needed; template fits inline.
+
+**§3 Concise: ✅.** Lean imperative steps; the exact send command + message template earn their
+tokens. No generic padding.
+
+**§4 Freedom: ✅.** Correctly mixed — narrow (fixed output template, exact send command, "trust
+`ACTIVE_METRO`"), open (search/rank/discovery prose). "Never invent shows/dates/links" is a
+well-placed guard on the one fabrication-prone step.
+
+**§5 Evals: 🟡 (recommend).** None built. Three tests logged (ranking+cap, empty-week honesty,
+no-fabricated-link). Needs the eval harness — deferred to the interactive run with Cole.
+
+**§6 Anti-patterns: ✅.** No time-sensitive/voodoo constants; forward slashes; consistent terms.
+Minor/noted: the standalone-send step hardcodes the absolute macOS `send.scpt` path — acceptable
+(`@local`-only execution path, parallel to startup-radar's `validate.py`), left as-is.
+
+**Verdict:** 5 sections clean, 1 structural fix (description person-form), 1 eval recommendation.
+Healthy skill.
+
+---
+
+## Summary across all audited skills
 
 | Skill | Lines | §1 Desc | §2 Disclosure | §3 Concise | §4 Freedom | §5 Evals | §6 Anti-patterns | Fixed |
 |---|---|---|---|---|---|---|---|---|
@@ -152,6 +185,7 @@ fixes applied or needed.
 | `orchestrate-agents` | 55 | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | none |
 | `wiki-query` | 71 | ✅ | ✅ | 🟡 | ✅ | 🟡 | ✅ | none |
 | `vault-autoresearch` | 41 | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | none |
+| `concert-digest` (2026-12-20) | 51 | 🔧 person | ✅ | ✅ | ✅ | 🟡 | ✅ | §1 desc person-form |
 
 **Cross-skill pattern:** the universal gap is **evals (§5)**. Every audited skill lacks an
 objective test harness. The one-line fix for all four: write ~3 `(query, files,
