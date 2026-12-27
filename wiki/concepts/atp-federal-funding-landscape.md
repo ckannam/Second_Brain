@@ -32,6 +32,18 @@ Companion to [[athletic-training-portal]] and [[atp-competitive-analysis]].
 
 ---
 
+### 🔁 DSIP + AFWERX monitoring note — 2026-12-27 (Dec check; supersedes the Oct "next pre-release" timing)
+
+Automated web-search scan (secondary sources only — direct fetches of DSIP/aggregator sites were blocked by the sandbox network, so **verify in DSIP before acting**):
+
+- **FY27 Release 2:** pre-released **Nov 4, 2026**, opened **Dec 2**, proposals due **Wed Jan 6, 2027, 12:00 PM ET** (AFWERX's own listing shows DAF Specific Topic 27.BZ closing Jan 5, STTR 27.TZ Jan 6). Sources disagree on topic count (83 vs 82; ~33 Direct-to-Phase-II). Topic-author contact window closed Dec 2.
+- **FY27 Release 3:** one third-party source reports a Dec 2 pre-release (47 topics, 8 STTR) with proposals due Feb 3, 2027 — unverified.
+- **Human performance / 711 HPW topic:** none confirmed in Release 2 — *not* the same as confirmed absent (topic list not read directly). AFWERX is moving from open topics to the *focused open topic* model; no human-performance FOT found.
+- **Unchanged:** the SOCOM standing BAA (rolling, discovery@socom.mil) remains the most direct fit.
+- **Remaining:** read the R2/R3 topic lists in DSIP for human-performance/aircrew keywords; Jan 2027 monthly check (first Wednesday = Jan 6).
+
+---
+
 ### 🔁 DSIP + AFWERX monitoring note — 2026-10-11
 
 Weekly scan run per the `@cloud` monitoring task. Key findings (web-verified, secondary sources):

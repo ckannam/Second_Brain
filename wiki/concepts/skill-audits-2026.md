@@ -144,7 +144,34 @@ fixes applied or needed.
 
 ---
 
-## Summary across all audited skills (2026-09-13)
+## 2026-12-27 — `concert-digest` (51 lines)
+
+**Subject:** `.claude/skills/concert-digest/SKILL.md`, 51 lines, git-tracked. Composes (and in
+standalone mode sends) Cole's weekly "Concerts near you" iMessage digest. First dedicated
+per-section audit → [[skill-audit-concert-digest]]; the 2026-08-08 worked-example sweep had only
+given it a one-line pass.
+
+**§1 Description: 🔧 Fixed.** Opened second-person ("Use to compose…") → changed to third-person
+("Composes…"), same fix as `startup-radar`. All trigger phrases unchanged, so firing behavior is
+identical — a pure form fix, applied unattended.
+
+**§2–§4: ✅.** 51 lines (well under the ceiling); concise with an earned, operation-specific
+"never invent shows/dates/links" rule carrying a concrete `tix: search …` fallback; freedom
+matched to task (narrow-bridge output/delivery contract + `ACTIVE_METRO` guard, prose latitude
+for discovery picks).
+
+**§5 Evals: 🟡 (recommend).** None built — the universal gap. Three recommended: a taste-ranking
+test, an empty-week honesty test (expect the "Quiet week" fallback, not invented shows), and a
+mode-contract test (`section` returns only the block; `standalone` sends then stops).
+
+**§6 Anti-patterns: ✅.** The absolute `osascript …/send.scpt` path is correct (external system
+script, not a vault file). No baked-in dates (TODAY/metro passed at launch), no voodoo constants.
+
+**Verdict:** 1 structural fix (§1 third-person), 1 eval recommendation; otherwise healthy.
+
+---
+
+## Summary across all audited skills (updated 2026-12-27)
 
 | Skill | Lines | §1 Desc | §2 Disclosure | §3 Concise | §4 Freedom | §5 Evals | §6 Anti-patterns | Fixed |
 |---|---|---|---|---|---|---|---|---|
@@ -152,6 +179,7 @@ fixes applied or needed.
 | `orchestrate-agents` | 55 | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | none |
 | `wiki-query` | 71 | ✅ | ✅ | 🟡 | ✅ | 🟡 | ✅ | none |
 | `vault-autoresearch` | 41 | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | none |
+| `concert-digest` (2026-12-27) | 51 | 🔧 person | ✅ | ✅ | ✅ | 🟡 | ✅ | §1 3rd-person |
 
 **Cross-skill pattern:** the universal gap is **evals (§5)**. Every audited skill lacks an
 objective test harness. The one-line fix for all four: write ~3 `(query, files,
