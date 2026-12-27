@@ -66,3 +66,7 @@ ts	mode	target	debt_before	debt_after	status	note
 2026-11-08T01:12	A	(none)	0	0	skip	Phase-0 baseline HEALTH_DEBT=0, empty defect set; no Phase-1 fast-track heals needed tonight
 2026-12-13T06:11	A	(none)	0	0	skip	Phase-0 baseline HEALTH_DEBT=0, empty defect set; no Phase-1 fast-track heals needed tonight
 2026-12-27T06:10	A	(none)	0	0	skip	Phase-0 baseline HEALTH_DEBT=0, empty defect set; no heals; build-heal also none (debt 0 after build)
+2026-12-27T06:15	build	.claude/skills/concert-digest/SKILL.md + wiki/concepts/skill-audit-concert-digest.md	0	0	keep	concert-digest dedicated audit: §1 second→third-person fix; audit page + scoreboard (5 skills); indexed + reciprocal links; .claude/+index unscored, debt stays 0
+2026-12-27T06:16	build	wiki/concepts/atp-nc-nondilutive-funding.md + tasks/index.md	0	0	keep	One NC Matching FY2027: solicitation released Dec 14 confirmed but commerce.nc.gov blocked; logged $75K-vs-$60K cap conflict + unblock path; task stays open
+2026-12-27T06:17	A	(build-heal check)	0	0	skip	re-scored after continuation build; HEALTH_DEBT=0, no build-introduced objective defect
+2026-12-27T06:18	B	wiki/concepts/json-prompting.md	0	0	keep	MODE B: enriched well-linked json-prompting stub (5 lines, 6+ inbound) to full concept page; reciprocal link to agentic-dsl; synthesis + sourced nano-banana claim preserved; debt stays 0
